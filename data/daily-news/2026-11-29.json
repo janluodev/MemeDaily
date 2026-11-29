@@ -1,0 +1,1078 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:06:54+08:00",
+  "items": [
+    {
+      "category": "民生社会",
+      "headline": "📝2027国考开考，345万人过审",
+      "heat_rank": 1,
+      "id": "2026-11-29-2027-national-civil-service-written-exam-opens",
+      "occurred_at": "2026-11-29T09:00:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "开考安排、入场要求以国家公务员局及考点公告为准，成绩公布时间以官方通知为准。"
+      },
+      "scope": "domestic",
+      "score": 96,
+      "score_breakdown": {
+        "heat": 38,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "人民网",
+          "url": "http://edu.people.com.cn/n1/2026/1129/c1006-40842246.html",
+          "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认今日开考、过审人数与招录计划结构，发布于2026-11-29 08:11。"
+        }
+      ],
+      "story_identity": "cn-2027-national-civil-service-written-exam-opens",
+      "summary": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日开考，345万人通过资格审查，计划招录3.57万人，报录比约97:1。2.69万个计划投向县区级及以下，2.46万个面向应届高校毕业生，开考15分钟后禁止入场。",
+      "topic": "教育考试"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏥四川职工医保门诊待遇今起统一",
+      "heat_rank": 2,
+      "id": "2026-11-29-sichuan-outpatient-insurance-standards-effective",
+      "occurred_at": "2026-11-29T00:00:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "具体报销流程、异地就医和慢特病政策以四川省医保局及各市州经办机构说明为准。"
+      },
+      "scope": "domestic",
+      "score": 94,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "人民网四川频道",
+          "url": "http://sc.people.com.cn/n2/2026/1105/c345167-41742140.html",
+          "title": "11月底实施！四川明确职工医保这一标准",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认11月29日起施行及起付线、支付比例标准，页面发布于2026-11-05。"
+        }
+      ],
+      "story_identity": "cn-sichuan-outpatient-insurance-standards-effective",
+      "summary": "四川省职工基本医疗保险门诊共济保障待遇标准今起施行：在职职工年度起付线200元、退休人员150元；三级定点医疗机构支付比例50%，二级及以下和定点零售药店60%，退休人员支付比例在此基础上逐步提高10个百分点。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "❄️新疆北部强降雪，局地暴雪",
+      "heat_rank": 3,
+      "id": "2026-11-29-xinjiang-north-heavy-snow-travel-warning-nov29",
+      "occurred_at": "2026-11-29T08:00:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "降雪强度和范围以中央气象台及新疆各级气象台最新预警为准，注意交通管制信息。"
+      },
+      "scope": "domestic",
+      "score": 93,
+      "score_breakdown": {
+        "heat": 35,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "official",
+          "outlet": "中央气象台",
+          "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
+          "title": "未来三天新疆北部有大范围降雪",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认未来三天新疆北部大范围降雪预报，发布于2026-11-29 08时。"
+        },
+        {
+          "tier": "official",
+          "outlet": "中央气象台",
+          "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
+          "title": "新疆有大范围降雪天气 南海海域和东北地区等地有大风",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "11月29日天气公报确认降雪范围及大风区域。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIidQpMvXOFTqXNKykH7RI261129.shtml",
+          "title": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "补充全国偏暖背景与新疆降雪提示，发布于2026-11-29 08:19。"
+        }
+      ],
+      "story_identity": "cn-xinjiang-north-heavy-snow-travel-warning-nov29",
+      "summary": "中央气象台预报，未来三天新疆北部有大范围降雪：塔城、博尔塔拉、伊犁河谷及天山山区有中到大雪，局地暴雪或大暴雪，并伴有大风降温。公众出行需注意道路积雪结冰和低能见度，牧区需防范牲畜受冻和棚圈安全。",
+      "topic": "自然灾害"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚇美兰机场T1高铁接驳改道",
+      "heat_rank": 4,
+      "id": "2026-11-29-meilan-airport-t1-rail-shuttle-detour-nov29",
+      "occurred_at": "2026-11-29T00:00:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "施工周期、摆渡车班次和具体动线以海口美兰机场现场指引及官方公告为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 27,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "major_media",
+          "outlet": "椰网",
+          "url": "https://www.hndnews.com/p/765742.html",
+          "title": "11月29日起，美兰机场T1往返美兰高铁站接驳直梯升级改造，旅客出行动线有调整",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认11月29日起施工及动线调整安排，发布于2026-11-28。"
+        },
+        {
+          "tier": "major_media",
+          "outlet": "南海网",
+          "url": "https://www.hinews.cn/page?n=2849789&m=1&s=1044",
+          "title": "旅客请绕行！海口美兰机场T1航站楼高铁接驳直梯升级改造",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "提供绕行方案与免费摆渡信息，发布于2026-11-27。"
+        }
+      ],
+      "story_identity": "cn-meilan-airport-t1-rail-shuttle-detour-nov29",
+      "summary": "海口美兰机场T1航站楼往返美兰高铁站的接驳直梯今起封闭升级改造。步行旅客可经航空旅游城通行，需要直梯的旅客可绕行T2航站楼，并乘坐免费摆渡车往返T1、T2，机场提醒预留更多换乘时间。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚧越马比赛日道路分时管制",
+      "heat_rank": 5,
+      "id": "2026-11-29-shaoxing-marathon-race-day-traffic-controls-nov29",
+      "occurred_at": "2026-11-29T06:30:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "管制时段、路段和解除时间以绍兴公安交管部门现场指挥及最新通告为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 28,
+        "freshness": 20,
+        "everyday_relevance": 21,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "official",
+          "outlet": "绍兴市公安局交通管理支队",
+          "url": "http://www.sxym.org.cn/html/page-22800.html",
+          "title": "关于2026瑞丰银行绍兴马拉松赛事期间对部分道路采取临时交通管制的通告",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认管制路段、时段与绕行安排，通告落款2026-11-20。"
+        },
+        {
+          "tier": "major_media",
+          "outlet": "绍兴网",
+          "url": "http://www.shaoxing.com.cn/xinwen/p/3480162.html",
+          "title": "周日越马出行必看！绍兴这些路段分时管制，附绕行指南",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "提供管制清单与医院、车站绕行指引，发布于2026-11-27。"
+        }
+      ],
+      "story_identity": "cn-shaoxing-marathon-race-day-traffic-controls-nov29",
+      "summary": "2026绍兴马拉松今日开赛，公安交管部门自6:30起对赛道周边多路段实施分时交通管制，并公布医院、绍兴站及高铁北站绕行路线和24个通行活口。市民出行请提前规划，赴考公务员的考生也需预留充足时间。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚄重庆北至巫山今日加开列车",
+      "heat_rank": 6,
+      "id": "2026-11-29-chongqingbei-wushan-extra-trains-nov29",
+      "occurred_at": "2026-11-29T08:51:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "加开趟次、时刻和余票以铁路12306及成都局集团最新公告为准。"
+      },
+      "scope": "domestic",
+      "score": 82,
+      "score_breakdown": {
+        "heat": 26,
+        "freshness": 20,
+        "everyday_relevance": 21,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "official",
+          "outlet": "中国铁路成都局集团",
+          "url": "https://mobile.12306.cn/mormhweb/zxdt_news/202611/t20261128_46686.html",
+          "title": "中国铁路成都局集团有限公司关于2026年11月29日至12月9日加开部分列车的公告",
+          "captured_at": "2026-11-29T12:06:54+08:00",
+          "note": "确认11月29日起加开重庆北至巫山列车及车次安排，公告发布于2026-11-28。"
+        }
+      ],
+      "story_identity": "cn-chongqingbei-wushan-extra-trains-nov29",
+      "summary": "中国铁路成都局集团公告，11月29日重庆北至巫山双向加开4趟列车，首班S5452次8:51从重庆北发出，后续加开持续至12月9日。有出行需求的旅客可通过12306网站或客户端查询时刻和余票。",
+      "topic": "交通出行"
+    }
+  ],
+  "policy_version": "v3-domestic-majority",
+  "rubric_version": "v3-domestic-majority",
+  "run_report": {
+    "candidates_scanned": 47,
+    "dropped_capacity": 0,
+    "dropped_low_confidence": 37,
+    "dropped_safety": {
+      "geopolitics": 1,
+      "minors": 1,
+      "controversy": 1,
+      "propaganda": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 43,
+      "official_sources": 3,
+      "state_media_sources": 3,
+      "major_media_sources": 2,
+      "aggregator_sources": 0,
+      "dropped_insufficient_evidence": 0
+    },
+    "published": 6,
+    "selection": {
+      "candidate_audit": [
+        {
+          "candidate_key": "2026-11-29-2027-national-civil-service-written-exam-opens",
+          "item_id": "2026-11-29-2027-national-civil-service-written-exam-opens",
+          "occurred_at": "2026-11-29T09:00:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 96,
+          "score_breakdown": {
+            "heat": 38,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "cn-2027-national-civil-service-written-exam-opens",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-sichuan-outpatient-insurance-standards-effective",
+          "item_id": "2026-11-29-sichuan-outpatient-insurance-standards-effective",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 94,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "cn-sichuan-outpatient-insurance-standards-effective",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-29-xinjiang-north-heavy-snow-travel-warning-nov29",
+          "item_id": "2026-11-29-xinjiang-north-heavy-snow-travel-warning-nov29",
+          "occurred_at": "2026-11-29T08:00:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 93,
+          "score_breakdown": {
+            "heat": 35,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "cn-xinjiang-north-heavy-snow-travel-warning-nov29",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-11-29-meilan-airport-t1-rail-shuttle-detour-nov29",
+          "item_id": "2026-11-29-meilan-airport-t1-rail-shuttle-detour-nov29",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "cn-meilan-airport-t1-rail-shuttle-detour-nov29",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-shaoxing-marathon-race-day-traffic-controls-nov29",
+          "item_id": "2026-11-29-shaoxing-marathon-race-day-traffic-controls-nov29",
+          "occurred_at": "2026-11-29T06:30:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 14
+          },
+          "story_identity": "cn-shaoxing-marathon-race-day-traffic-controls-nov29",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-chongqingbei-wushan-extra-trains-nov29",
+          "item_id": "2026-11-29-chongqingbei-wushan-extra-trains-nov29",
+          "occurred_at": "2026-11-29T08:51:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "cn-chongqingbei-wushan-extra-trains-nov29",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-zhengkai-zhengji-intercity-alipay-code-riding",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 89,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 17,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "cn-zhengkai-zhengji-intercity-alipay-code-riding",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-chongqing-12353-funeral-service-hotline-launches",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 18,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "cn-chongqing-12353-funeral-service-hotline-launches",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-29-liuzhou-wuzhou-railway-dynamic-testing-begins",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T08:10:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 18,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "cn-liuzhou-wuzhou-railway-dynamic-testing-begins",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-paper-short-drama-products-delisted-ecommerce",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 85,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 17,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "cn-paper-short-drama-products-delisted-ecommerce",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-29-maritime-silk-road-festival-fuzhou-2026",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 17,
+            "everyday_relevance": 17,
+            "evidence": 14
+          },
+          "story_identity": "cn-maritime-silk-road-festival-fuzhou-2026",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-guangxi-danzhou-cured-meat-food-festival-2026",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 71,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 17,
+            "everyday_relevance": 17,
+            "evidence": 14
+          },
+          "story_identity": "cn-guangxi-danzhou-cured-meat-food-festival-2026",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-shenzhou-23-24-crew-handover-completed",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 17,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "cn-shenzhou-23-24-crew-handover-completed",
+          "topic": "太空航天"
+        },
+        {
+          "candidate_key": "2026-11-29-hohhot-qinghe-trains-resume-nov28-29",
+          "drop_reason": "仅单篇主流媒体转载，证据组合不足，按低置信处理",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 17,
+            "everyday_relevance": 19,
+            "evidence": 9
+          },
+          "story_identity": "cn-hohhot-qinghe-trains-resume-nov28-29",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-henan-athlete-certificate-fraud-warning",
+          "drop_reason": "仅单篇主流报道，证据组合不足，按低置信处理",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 17,
+            "everyday_relevance": 19,
+            "evidence": 8
+          },
+          "story_identity": "cn-henan-athlete-certificate-fraud-warning",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-kamchatka-russia-m6-8-earthquake-nov28",
+          "drop_reason": "远洋地震无对我国影响通报，日常相关性仅达下限，不入选",
+          "occurred_at": "2026-11-28T21:15:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "international",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 12
+          },
+          "story_identity": "cn-kamchatka-russia-m6-8-earthquake-nov28",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-11-29-yumin-xinjiang-blizzard-warning-upgraded-yellow",
+          "drop_reason": "与新疆北部强降雪入选条同质，不单列",
+          "occurred_at": "2026-11-29T01:12:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 71,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "cn-yumin-xinjiang-blizzard-warning-upgraded-yellow",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-11-29-hebei-2027-calligraphy-art-exam-nov29",
+          "drop_reason": "例行考务安排，无实质新政策进展",
+          "occurred_at": "2026-11-29T09:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "cn-hebei-2027-calligraphy-art-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-hebei-2027-art-design-color-exam-nov29",
+          "drop_reason": "例行考务安排，无实质新政策进展",
+          "occurred_at": "2026-11-29T09:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 14
+          },
+          "story_identity": "cn-hebei-2027-art-design-color-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-guangdong-2027-calligraphy-exam-nov29",
+          "drop_reason": "例行考务安排，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "cn-guangdong-2027-calligraphy-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-guangdong-2027-art-design-color-exam-nov29",
+          "drop_reason": "例行考务安排且总分偏低，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 13
+          },
+          "story_identity": "cn-guangdong-2027-art-design-color-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-guangdong-2027-film-directing-written-exam-nov29",
+          "drop_reason": "例行考务安排且总分偏低，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 67,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 13
+          },
+          "story_identity": "cn-guangdong-2027-film-directing-written-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-shandong-2027-calligraphy-written-exam-nov29",
+          "drop_reason": "例行考务安排，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "cn-shandong-2027-calligraphy-written-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-shandong-2027-art-color-exam-nov29",
+          "drop_reason": "例行考务安排且总分偏低，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 13
+          },
+          "story_identity": "cn-shandong-2027-art-color-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-xinjiang-2027-music-written-exam-nov29",
+          "drop_reason": "例行考务安排，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "cn-xinjiang-2027-music-written-exam-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-xinjiang-2027-multiple-art-written-exams-nov29",
+          "drop_reason": "例行考务安排且总分偏低，无实质新政策进展",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 13
+          },
+          "story_identity": "cn-xinjiang-2027-multiple-art-written-exams-nov29",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-29-guangan-marathon-2026-nov29",
+          "drop_reason": "仅有赛前预告，未核到实际举行报道，证据强度不足",
+          "occurred_at": "2026-11-29T08:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 8
+          },
+          "story_identity": "cn-guangan-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-jieyang-marathon-2026-nov29",
+          "drop_reason": "仅有赛前预告，未核到实际举行报道，证据强度不足",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 67,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 8
+          },
+          "story_identity": "cn-jieyang-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-xianyou-marathon-2026-nov29",
+          "drop_reason": "仅有赛前预告，未核到实际举行报道，证据强度不足",
+          "occurred_at": "2026-11-29T07:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 66,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 8
+          },
+          "story_identity": "cn-xianyou-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-shaoxing-marathon-2026-nov29",
+          "drop_reason": "赛事本体仅有预告，入选采用确定性更高的交通管制事件",
+          "occurred_at": "2026-11-29T07:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 8
+          },
+          "story_identity": "cn-shaoxing-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-quzhou-marathon-2026-nov29",
+          "drop_reason": "仅运营方早期预告，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 59,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 6
+          },
+          "story_identity": "cn-quzhou-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-zhaoqing-marathon-2026-nov29",
+          "drop_reason": "仅早期报名宣传，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 56,
+          "score_breakdown": {
+            "heat": 16,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 5
+          },
+          "story_identity": "cn-zhaoqing-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-qiandao-lake-marathon-2026-nov29",
+          "drop_reason": "仅早期定档稿且单篇主流来源，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 62,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 8
+          },
+          "story_identity": "cn-qiandao-lake-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-daxin-half-marathon-2026-nov29",
+          "drop_reason": "仅排期转述，低于65分合格线",
+          "occurred_at": "2026-11-29T07:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 57,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 5
+          },
+          "story_identity": "cn-daxin-half-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-baise-half-marathon-2026-nov29",
+          "drop_reason": "仅报名平台预告，低于65分合格线",
+          "occurred_at": "2026-11-29T07:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 57,
+          "score_breakdown": {
+            "heat": 16,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 6
+          },
+          "story_identity": "cn-baise-half-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-lingshui-half-marathon-2026-nov29",
+          "drop_reason": "仅赛事日历，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 54,
+          "score_breakdown": {
+            "heat": 14,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 5
+          },
+          "story_identity": "cn-lingshui-half-marathon-2026-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-guangzhou-bus-stop-route-changes-nov28",
+          "drop_reason": "仅单篇主流转载，证据组合不足，按低置信处理",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 66,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 17,
+            "everyday_relevance": 20,
+            "evidence": 9
+          },
+          "story_identity": "cn-guangzhou-bus-stop-route-changes-nov28",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-29-namcha-barwa-culture-month-closing-events",
+          "drop_reason": "仅官方排期，实际完成未核且低于65分",
+          "occurred_at": "2026-11-27T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 58,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 14,
+            "everyday_relevance": 17,
+            "evidence": 8
+          },
+          "story_identity": "cn-namcha-barwa-culture-month-closing-events",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-hengqin-flower-festival-weekend-nov28-29",
+          "drop_reason": "仅季前指南排期，单日完成未核且低于65分",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 61,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 17,
+            "everyday_relevance": 17,
+            "evidence": 8
+          },
+          "story_identity": "cn-hengqin-flower-festival-weekend-nov28-29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-29-tangshan-library-mobile-community-service-nov29",
+          "drop_reason": "仅预告且单篇主流来源，低于65分合格线",
+          "occurred_at": "2026-11-29T10:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 61,
+          "score_breakdown": {
+            "heat": 15,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 8
+          },
+          "story_identity": "cn-tangshan-library-mobile-community-service-nov29",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-29-rural-eldercare-service-gap-analysis-cctv",
+          "drop_reason": "周刊分析节目，非政策新进展，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 62,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 10,
+            "everyday_relevance": 20,
+            "evidence": 12
+          },
+          "story_identity": "cn-rural-eldercare-service-gap-analysis-cctv",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-29-xinmi-qiboshan-new-prescription-steles",
+          "drop_reason": "地方性文化展示，低于65分合格线",
+          "occurred_at": "2026-11-27T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 58,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 14,
+            "everyday_relevance": 16,
+            "evidence": 10
+          },
+          "story_identity": "cn-xinmi-qiboshan-new-prescription-steles",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-29-uk-benefits-pensions-online-services-outage",
+          "drop_reason": "英国本地常规事件，relaxed_72h合格但层级未入选",
+          "occurred_at": "2026-11-27T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "international",
+          "score": 67,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 14,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "cn-uk-benefits-pensions-online-services-outage",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "minors"
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "controversy"
+        },
+        {
+          "candidate_key": "candidate-4",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 6,
+        "relaxed_48h": 22,
+        "relaxed_72h": 32
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 47,
+          "cumulative_unique_candidates": 47,
+          "source_scope": [
+            "中央气象台与地方预警发布机构",
+            "12306与铁路运营机构",
+            "教育考试院与招考机构",
+            "地方政府及公共服务机构",
+            "新华社、人民网、央视、中新网",
+            "省市主流媒体"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "official",
+      "state_media",
+      "major_media"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
