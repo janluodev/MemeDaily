@@ -1,0 +1,1078 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:35:58+08:00",
+  "items": [
+    {
+      "category": "民生社会",
+      "headline": "🚰农村饮水工程闲置，村民仍在挑水",
+      "heat_rank": 1,
+      "id": "2026-11-30-rural-water-projects-idle-investigation",
+      "occurred_at": "2026-11-29T20:55:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "工程整改和通水进度以地方政府及水利部门后续通报为准。"
+      },
+      "scope": "domestic",
+      "score": 96,
+      "score_breakdown": {
+        "heat": 36,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
+          "title": "耗资数千万元村民仍挑水 惠民饮水工程成“纯摆设”",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "总台财经调查曝光湖南新化饮水工程闲置，发布于2026-11-29 20:55。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739744.shtml",
+          "title": "投资千万元饮水工程没通水 惠民饮水工程打水漂",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "河南洛宁同类调查报道，发布于2026-11-29 20:54。"
+        }
+      ],
+      "story_identity": "rural-water-projects-idle-investigation",
+      "summary": "总台记者调查曝光：湖南新化、河南洛宁多处投资数千万元的惠民饮水工程建成后长期未通水，村民仍需挑水吃，暴露出建后管护缺位问题。当地已回应将排查整改，保障农村供水正常运行。",
+      "topic": "民生服务"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚨扫码捐款、扫充电桩，银行卡竟被月月扣保费",
+      "heat_rank": 2,
+      "id": "2026-11-30-insurance-hidden-sales-scene-deductions",
+      "occurred_at": "2026-11-29T10:59:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "退保退费渠道和整治进展以金融监管总局及保险机构官方说明为准。"
+      },
+      "scope": "domestic",
+      "score": 95,
+      "score_breakdown": {
+        "heat": 37,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739518.shtml",
+          "title": "捐笔爱心款、扫个充电桩……银行卡竟被月月扣保费",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "揭示多场景隐藏投保与免密代扣问题及监管整治，发布于2026-11-29 10:59。"
+        }
+      ],
+      "story_identity": "insurance-hidden-sales-scene-deductions",
+      "summary": "媒体调查揭示网购、出行、公益等场景中的隐藏投保套路：捐爱心款、扫码充电后被开通保险并免密代扣。监管已点名八类不当销售行为并开展集中整治，消费者可留意账单并依法退保退费。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🍽️食品召回时限12月起压缩",
+      "heat_rank": 3,
+      "id": "2026-11-30-food-recall-startup-time-shortened-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "召回分级和时限细则以市场监管总局正式文本为准。"
+      },
+      "scope": "domestic",
+      "score": 92,
+      "score_breakdown": {
+        "heat": 32,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的食品召回等民生新规，发布于2026-11-29 09:43。"
+        },
+        {
+          "tier": "official",
+          "outlet": "市场监管总局",
+          "url": "https://www.samr.gov.cn:9998/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_d285e36b03ce4ce68832a098be50782f.html",
+          "title": "食品召回管理办法",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "规章原文，确认二三级召回时限压缩，12月1日施行。"
+        }
+      ],
+      "story_identity": "food-recall-startup-time-shortened-dec1",
+      "summary": "《食品召回管理办法》12月1日起施行：二级召回启动时限由48小时压缩至36小时，三级由72小时压缩至48小时，并明确召回信息公示、停止经营和处置要求，问题食品将更快下架。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🛒网购重点工业产品须亮证亮报告",
+      "heat_rank": 4,
+      "id": "2026-11-30-online-industrial-product-sales-disclosure-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "重点产品目录和核验流程以市场监管总局及电商平台公告为准。"
+      },
+      "scope": "domestic",
+      "score": 90,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的网络销售质量监管等新规，发布于2026-11-29 09:43。"
+        },
+        {
+          "tier": "official",
+          "outlet": "市场监管总局",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2025/art_ed09580528e343ebb9a294a752ab97d0.html",
+          "title": "网络销售重点工业产品质量安全监督管理规定",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "规章原文，确认亮证亮报告和平台核验要求，12月1日施行。"
+        }
+      ],
+      "story_identity": "online-industrial-product-sales-disclosure-dec1",
+      "summary": "《网络销售重点工业产品质量安全监督管理规定》12月1日实施：商家须展示生产者信息、产品执行标准和警示说明，平台须核验生产许可证或检验报告，覆盖电动自行车、燃气用具等重点品类。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚄帮他人买火车票可代开发票",
+      "heat_rank": 5,
+      "id": "2026-11-30-railway-einvoice-purchaser-for-passenger-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "开票流程和适用范围以铁路12306公告及客户端说明为准。"
+      },
+      "scope": "domestic",
+      "score": 90,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的铁路电子发票等新规，发布于2026-11-29 09:43。"
+        },
+        {
+          "tier": "official",
+          "outlet": "中国铁路12306",
+          "url": "https://www.12306.cn/mormhweb/zxdt/202611/t20261125_46680.html",
+          "title": "关于进一步优化铁路旅客运输领域全面数字化电子发票有关事项的公告",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "确认购票人可为乘车人代开电子发票及180日期限，发布于2026-11-25。"
+        }
+      ],
+      "story_identity": "railway-einvoice-purchaser-for-passenger-dec1",
+      "summary": "铁路电子发票进一步优化：12月1日起，购票人可在12306为乘车人线上开具电子发票，解决帮父母、同事购票的报销难题，开具期限为行程结束后180日内。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚗进口小客车上牌全程网办",
+      "heat_rank": 6,
+      "id": "2026-11-30-imported-car-registration-online-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "适用车型范围和操作流程以公安交管部门公告及12123APP指引为准。"
+      },
+      "scope": "domestic",
+      "score": 87,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的交管便民等新规，发布于2026-11-29 09:43。"
+        },
+        {
+          "tier": "official",
+          "outlet": "北京市人民政府",
+          "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261110_4940623.html",
+          "title": "5项交管便民利企新措施下月推行",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "确认进口小客车上牌全程网办等5项措施，发布于2026-11-10。"
+        }
+      ],
+      "story_identity": "imported-car-registration-online-dec1",
+      "summary": "12月1日起，进口小微型客车注册登记实现全程网办：车主通过交管12123APP即可完成查验信息联网核查、选号和上牌，企业用户纸质营业执照免提交，无需再跑车管所窗口。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🔌电动自行车充电器新国标来了",
+      "heat_rank": 7,
+      "id": "2026-11-30-ebike-charger-standard-wireless-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "标准过渡期和在售产品合规安排以标准化管理部门及企业公告为准。"
+      },
+      "scope": "domestic",
+      "score": 86,
+      "score_breakdown": {
+        "heat": 29,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的电动自行车充电器等新规，发布于2026-11-29 09:43。"
+        }
+      ],
+      "story_identity": "ebike-charger-standard-wireless-dec1",
+      "summary": "电动自行车充电器强制性国家标准12月1日实施：首次将无线充电纳入规范，并强化有线接口统一、通信协议和电磁兼容要求，减少混用充电器带来的起火风险。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🥫贴牌食品委托双方都要担责",
+      "heat_rank": 8,
+      "id": "2026-11-30-food-contract-manufacturing-responsibility-dec1",
+      "occurred_at": "2026-11-29T09:43:21+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "委托生产备案和标示要求以市场监管总局正式文本为准。"
+      },
+      "scope": "domestic",
+      "score": 86,
+      "score_breakdown": {
+        "heat": 28,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
+          "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "汇总12月起施行的食品委托生产等新规，发布于2026-11-29 09:43。"
+        },
+        {
+          "tier": "official",
+          "outlet": "市场监管总局",
+          "url": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_cc89b85183994a119bfa11735e7300b5.html",
+          "title": "食品委托生产监管新规将实施 涉及商超自有品牌、联名款等",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "确认委托双方责任划分和实施安排。"
+        }
+      ],
+      "story_identity": "food-contract-manufacturing-responsibility-dec1",
+      "summary": "食品委托生产监管新规12月1日实施：覆盖商超自有品牌、联名款等贴牌食品，明确委托方监督责任和受托方生产责任，要求留存记录、标示委托信息，出问题双方都不能甩锅。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "💊四川药店刷医保个人账户有了白名单",
+      "heat_rank": 9,
+      "id": "2026-11-30-sichuan-pharmacy-medical-account-whitelist-dec1",
+      "occurred_at": "2026-11-29T10:00:07+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "可刷品类清单和异地使用规则以四川省医保局及药店公示为准。"
+      },
+      "scope": "domestic",
+      "score": 85,
+      "score_breakdown": {
+        "heat": 27,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中新网四川",
+          "url": "https://www.sc.chinanews.com.cn/shouye/2026-11-29/252774.html",
+          "title": "四川人这些新规12月起将影响你我生活",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "确认医保个人账户白名单等四川12月新规，发布于2026-11-29 10:00。"
+        }
+      ],
+      "story_identity": "sichuan-pharmacy-medical-account-whitelist-dec1",
+      "summary": "四川明确职工医保个人账户药店使用范围：药品、医疗器械、消毒用品等可刷，保健食品、化妆品、米面油和智能穿戴设备等不可刷，12月1日起执行，防止医保卡变购物卡。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🎨艺考“考评分离”已覆盖31省份",
+      "heat_rank": 10,
+      "id": "2026-11-30-art-exam-evaluation-separation-all-provinces",
+      "occurred_at": "2026-11-29T11:25:50+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "各省统考安排、科目设置和评分规则以省级教育招生考试机构通知为准。"
+      },
+      "scope": "domestic",
+      "score": 84,
+      "score_breakdown": {
+        "heat": 28,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/29/ARTIqxuVyo2XZ6EMSPYYWcfs261129.shtml",
+          "title": "2027年艺术类专业省级统考陆续开考 考试模式和选拔导向有何新变化",
+          "captured_at": "2026-11-30T06:35:58+08:00",
+          "note": "确认考评分离覆盖范围与考试模式变化，发布于2026-11-29 11:25。"
+        }
+      ],
+      "story_identity": "art-exam-evaluation-separation-all-provinces",
+      "summary": "2027年艺术类专业省级统考陆续开考：音乐、舞蹈、表（导）演等六大科类实现统考全覆盖，“考评分离”覆盖31个省份，其中14个省份实现面试类全科分离，考试公平性进一步提升。",
+      "topic": "教育考试"
+    }
+  ],
+  "policy_version": "v3-domestic-majority",
+  "rubric_version": "v3-domestic-majority",
+  "run_report": {
+    "candidates_scanned": 38,
+    "dropped_capacity": 8,
+    "dropped_low_confidence": 17,
+    "dropped_safety": {
+      "politics": 1,
+      "propaganda": 1,
+      "geopolitics": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 35,
+      "official_sources": 5,
+      "state_media_sources": 10,
+      "major_media_sources": 0,
+      "aggregator_sources": 0,
+      "dropped_insufficient_evidence": 0
+    },
+    "published": 10,
+    "selection": {
+      "candidate_audit": [
+        {
+          "candidate_key": "2026-11-30-rural-water-projects-idle-investigation",
+          "item_id": "2026-11-30-rural-water-projects-idle-investigation",
+          "occurred_at": "2026-11-29T20:55:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 96,
+          "score_breakdown": {
+            "heat": 36,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "rural-water-projects-idle-investigation",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-insurance-hidden-sales-scene-deductions",
+          "item_id": "2026-11-30-insurance-hidden-sales-scene-deductions",
+          "occurred_at": "2026-11-29T10:59:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 95,
+          "score_breakdown": {
+            "heat": 37,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "insurance-hidden-sales-scene-deductions",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-food-recall-startup-time-shortened-dec1",
+          "item_id": "2026-11-30-food-recall-startup-time-shortened-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 92,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "food-recall-startup-time-shortened-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-online-industrial-product-sales-disclosure-dec1",
+          "item_id": "2026-11-30-online-industrial-product-sales-disclosure-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "online-industrial-product-sales-disclosure-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-railway-einvoice-purchaser-for-passenger-dec1",
+          "item_id": "2026-11-30-railway-einvoice-purchaser-for-passenger-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "railway-einvoice-purchaser-for-passenger-dec1",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-30-imported-car-registration-online-dec1",
+          "item_id": "2026-11-30-imported-car-registration-online-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 87,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "imported-car-registration-online-dec1",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-30-ebike-charger-standard-wireless-dec1",
+          "item_id": "2026-11-30-ebike-charger-standard-wireless-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "ebike-charger-standard-wireless-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-food-contract-manufacturing-responsibility-dec1",
+          "item_id": "2026-11-30-food-contract-manufacturing-responsibility-dec1",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "food-contract-manufacturing-responsibility-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-sichuan-pharmacy-medical-account-whitelist-dec1",
+          "item_id": "2026-11-30-sichuan-pharmacy-medical-account-whitelist-dec1",
+          "occurred_at": "2026-11-29T10:00:07+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 85,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "sichuan-pharmacy-medical-account-whitelist-dec1",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-30-art-exam-evaluation-separation-all-provinces",
+          "item_id": "2026-11-30-art-exam-evaluation-separation-all-provinces",
+          "occurred_at": "2026-11-29T11:25:50+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "art-exam-evaluation-separation-all-provinces",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-30-sichuan-elderly-care-regulation-dec1",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T10:00:07+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "sichuan-elderly-care-regulation-dec1",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-pinggu-rail22-bus-connection-consultation",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T19:08:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 81,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "pinggu-rail22-bus-connection-consultation",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-30-cosmetics-import-export-inspection-rules-dec1",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T09:43:21+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "cosmetics-import-export-inspection-rules-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-ziyang-public-eldercare-reform-disabled",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T12:00:34+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 14
+          },
+          "story_identity": "ziyang-public-eldercare-reform-disabled",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-qinghua-cardio-oncology-center-opens",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T11:19:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 13
+          },
+          "story_identity": "qinghua-cardio-oncology-center-opens",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-30-county-logistics-network-upgrade-2026",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T20:23:12+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 19,
+            "evidence": 14
+          },
+          "story_identity": "county-logistics-network-upgrade-2026",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-guangxi-reservoir-resettlement-funds-2026",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T20:01:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 76,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "guangxi-reservoir-resettlement-funds-2026",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-central-gale-blue-warning-lifted-nov29",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-29T18:00:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 15
+          },
+          "story_identity": "central-gale-blue-warning-lifted-nov29",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-11-30-inner-mongolia-education-health-infrastructure-funds",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T09:22:13+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 21,
+            "freshness": 20,
+            "everyday_relevance": 19,
+            "evidence": 14
+          },
+          "story_identity": "inner-mongolia-education-health-infrastructure-funds",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-chengdu-itf-mixed-team-world-cup-china-wins",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 18,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "chengdu-itf-mixed-team-world-cup-china-wins",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-universities-100-mile-relay-shanghai-final",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 18,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "universities-100-mile-relay-shanghai-final",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-classic-china-haiguo-tuzhi-tv-episode",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T20:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "classic-china-haiguo-tuzhi-tv-episode",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-community-hospital-exercise-prescription-center",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T16:12:22+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 81,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 18,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "community-hospital-exercise-prescription-center",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-30-flexible-work-partnership-labor-dispute-ruling",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T01:10:34+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 76,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 17,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "flexible-work-partnership-labor-dispute-ruling",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-sichuan-weather-information-service-rules-dec1",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T10:00:07+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 14
+          },
+          "story_identity": "sichuan-weather-information-service-rules-dec1",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-sanxingdui-jinsha-protection-regulation-dec1",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T10:00:07+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "sanxingdui-jinsha-protection-regulation-dec1",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-shanghai-community-football-league-final",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 16,
+            "everyday_relevance": 17,
+            "evidence": 14
+          },
+          "story_identity": "shanghai-community-football-league-final",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-siming-mountain-trail-race-2026",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 18,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "siming-mountain-trail-race-2026",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-beijing-ski-resorts-rail-gear-shuttle-upgrades",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 76,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 16,
+            "everyday_relevance": 20,
+            "evidence": 13
+          },
+          "story_identity": "beijing-ski-resorts-rail-gear-shuttle-upgrades",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-11-30-shingles-community-prevention-300-communities",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 16,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "shingles-community-prevention-300-communities",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-11-30-greater-bay-pickleball-guangzhou-2026",
+          "drop_reason": "总分低于65合格线",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 64,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 14,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "greater-bay-pickleball-guangzhou-2026",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-11-30-gdufs-continuing-ed-english-scores-nov30",
+          "drop_reason": "仅当日可查安排，低于65分合格线",
+          "occurred_at": "2026-11-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 64,
+          "score_breakdown": {
+            "heat": 14,
+            "freshness": 18,
+            "everyday_relevance": 17,
+            "evidence": 15
+          },
+          "story_identity": "gdufs-continuing-ed-english-scores-nov30",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-11-30-beijing-park-regulation-open-lawns",
+          "drop_reason": "条例11-27通过，超出72小时窗口，不作为新事件入选",
+          "occurred_at": "2026-11-27T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 12,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "beijing-park-regulation-open-lawns",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-11-30-chongqing-consumer-protection-regulation-revision",
+          "drop_reason": "11-25通过，超出72小时窗口",
+          "occurred_at": "2026-11-25T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 5,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "chongqing-consumer-protection-regulation-revision",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-11-30-guangzhou-ebike-road-restrictions-extension",
+          "drop_reason": "11-23发布，超出72小时窗口且低于65分",
+          "occurred_at": "2026-11-23T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 60,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 3,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "guangzhou-ebike-road-restrictions-extension",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 18,
+        "relaxed_48h": 24,
+        "relaxed_72h": 30
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 38,
+          "cumulative_unique_candidates": 38,
+          "source_scope": [
+            "新华社、央视网、中国新闻网等国家级媒体",
+            "市场监管总局、海关总署、12306、公安交管等部门发布",
+            "地方政府及教育考试机构",
+            "主流都市媒体和公开转载页"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "official",
+      "state_media"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
