@@ -1,0 +1,1263 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:39:49+08:00",
+  "items": [
+    {
+      "category": "民生社会",
+      "headline": "💳医保钱包代缴居民医保费全覆盖",
+      "heat_rank": 1,
+      "id": "2026-12-01-medical-insurance-wallet-family-payment-full-coverage",
+      "occurred_at": "2026-11-30T13:31:06+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "代缴流程、共济额度和集中缴费截止时间以参保地医保局通知为准。"
+      },
+      "scope": "domestic",
+      "score": 93,
+      "score_breakdown": {
+        "heat": 33,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "official",
+          "outlet": "国家医保局",
+          "url": "http://www.nhsa.gov.cn/art/2026/11/30/art_14_23553.html",
+          "title": "医保钱包代缴居民医保费统筹地区全覆盖",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认代缴功能全国统筹地区覆盖及累计人次，发布于2026-11-30。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/11/30/ARTILHjcZlokcIksGyNKzbZb261130.shtml",
+          "title": "医保钱包代缴居民医保费统筹地区全覆盖",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "央视网报道全文，发布于2026-11-30 13:31。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740025.shtml",
+          "title": "医保钱包代缴居民医保费统筹地区全覆盖",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "中新网同题报道，发布于2026-11-30 14:02。"
+        }
+      ],
+      "story_identity": "medical-insurance-wallet-family-payment-full-coverage",
+      "summary": "国家医保局通报：医保钱包代缴居民医保费已实现所有统筹地区全覆盖，参保人可用个人账户共济金额为家人缴费，累计代缴201.69万人次。年底居民医保集中缴费期，家人代缴更省事。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🔍81批次产品抽查不合格",
+      "heat_rank": 2,
+      "id": "2026-12-01-student-stationery-product-quality-sample-inspection",
+      "occurred_at": "2026-11-30T20:58:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "不合格批次明细和召回进展以市场监管总局及属地监管部门通报为准。"
+      },
+      "scope": "domestic",
+      "score": 92,
+      "score_breakdown": {
+        "heat": 33,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740253.shtml",
+          "title": "国家市场监管总局：81批次产品不合格 涉学生文具等",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认抽查批次、涉及品类和处置要求，发布于2026-11-30 20:58。"
+        },
+        {
+          "tier": "major_media",
+          "outlet": "北京日报客户端",
+          "url": "https://xinwen.bjd.com.cn/content/s6b0d609ae4b0e42f8f038b24.html",
+          "title": "市场监管总局：81批次产品不合格，涉老人鞋、学生文具等",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "央视财经同题报道，发布于2026-11-30 19:40。"
+        }
+      ],
+      "story_identity": "student-stationery-product-quality-sample-inspection",
+      "summary": "市场监管总局通报81批次产品质量监督抽查不合格，涉及学生文具、老人鞋、儿童手表等日用消费品，相关批次已要求下架、查封或扣押。给孩子买文具、给老人选鞋可留意不合格名单。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🥡17.7万骑手化身食安哨兵",
+      "heat_rank": 3,
+      "id": "2026-12-01-delivery-rider-food-safety-monitors",
+      "occurred_at": "2026-11-30T21:45:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "骑手监督员的上报流程和激励机制以各地市场监管部门说明为准。"
+      },
+      "scope": "domestic",
+      "score": 90,
+      "score_breakdown": {
+        "heat": 32,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "新华网",
+          "url": "https://www.news.cn/20261130/854e785bbdef4436b7c3c73c2003f1de/c.html",
+          "title": "社会共治护食安 17.7万外卖骑手成为食安监督员",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "新华社报道骑手监督员机制与成效，电头2026-11-30。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740308.shtml",
+          "title": "17.7万名外卖骑手成食品安全监督员 8.4万个问题线索被核查处置",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "中新网同题报道，发布于2026-11-30 21:45。"
+        }
+      ],
+      "story_identity": "delivery-rider-food-safety-monitors",
+      "summary": "全国17.7万名外卖骑手受聘为食品安全监督员，取餐途中可随手上报后厨卫生问题，已有8.4万个问题线索被核查处置。社会共治让外卖后厨多了一双双移动的眼睛。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🛠️中消协提醒：警惕上门维修计价陷阱",
+      "heat_rank": 4,
+      "id": "2026-12-01-home-repair-price-traps-consumer-warning",
+      "occurred_at": "2026-11-30T10:05:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "投诉渠道和维权流程以中消协及12315平台指引为准。"
+      },
+      "scope": "domestic",
+      "score": 89,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 13
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739895.shtml",
+          "title": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "央视新闻稿经中新网刊发，发布于2026-11-30 10:05。"
+        }
+      ],
+      "story_identity": "home-repair-price-traps-consumer-warning",
+      "summary": "中消协提醒消费者警惕上门维修“只报单价不讲总价”、低价引流诱单等计价陷阱：维修前先确认总价，增项留痕并约定质保，遇到乱收费可向平台或消协投诉。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "✈️国内航线燃油附加费12月5日起调整",
+      "heat_rank": 5,
+      "id": "2026-12-01-domestic-airline-fuel-surcharge-dec5-adjustment",
+      "occurred_at": "2026-11-30T17:39:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "各航司具体收费标准和生效时点以航空公司官方通知为准。"
+      },
+      "scope": "domestic",
+      "score": 88,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740180.shtml",
+          "title": "12月5日起国内航线燃油附加费调整",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认调整时间与分段标准，发布于2026-11-30 18:12。"
+        },
+        {
+          "tier": "major_media",
+          "outlet": "北京日报客户端",
+          "url": "https://xinwen.bjd.com.cn/content/s6b0d4443e4b039a8e2f43892.html",
+          "title": "12月5日起国内航线燃油附加费调整",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "央视财经同题报道，发布于2026-11-30 17:39。"
+        }
+      ],
+      "story_identity": "domestic-airline-fuel-surcharge-dec5-adjustment",
+      "summary": "多家航空公司通知，12月5日起国内航线燃油附加费调整：800公里（含）以下航段和800公里以上航段收费标准有变化，800公里以上航段调至150元。近期有出行计划的旅客可留意购票时间。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🪙金饰克价重回1100元",
+      "heat_rank": 6,
+      "id": "2026-12-01-gold-jewelry-price-returns-above-1100-yuan",
+      "occurred_at": "2026-11-30T16:00:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "金价实时波动，购买和投资决策请以实时报价和专业意见为准。"
+      },
+      "scope": "domestic",
+      "score": 86,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
+          "title": "金饰克价涨破1100元！业内人士提醒",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认克价水平与业内提醒，文中价格时点16:00，发布于2026-11-30 22:14。"
+        },
+        {
+          "tier": "major_media",
+          "outlet": "北京日报客户端",
+          "url": "https://xinwen.bjd.com.cn/content/s6b0d4edce4b039a8e2f438ff.html",
+          "title": "金饰克价涨破1100元，避免盲目追涨杀跌",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "央视财经同题报道，发布于2026-11-30 18:24。"
+        }
+      ],
+      "story_identity": "gold-jewelry-price-returns-above-1100-yuan",
+      "summary": "国内主流品牌金饰克价涨破1100元，报价约1103元/克。业内人士提醒：金饰含工艺溢价，不等同于投资金条，购买前分清消费与投资需求，避免盲目追涨杀跌。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🥶吉林发布寒潮蓝色预警",
+      "heat_rank": 7,
+      "id": "2026-12-01-jilin-cold-wave-blue-warning-nov30",
+      "occurred_at": "2026-11-30T15:49:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "降温幅度和时段以吉林省气象台最新预警为准。"
+      },
+      "scope": "domestic",
+      "score": 85,
+      "score_breakdown": {
+        "heat": 26,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "official",
+          "outlet": "国家应急广播",
+          "url": "https://www.cneb.gov.cn/yjxx/lanseyj/20261130/t20261130_527887747.html",
+          "title": "吉林省发布寒潮蓝色预警",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认预警内容与发布时间2026-11-30 15:49。"
+        },
+        {
+          "tier": "official",
+          "outlet": "中国天气网",
+          "url": "http://www.weather.com.cn/alarm/newalarmcontent.shtml?file=10106-20261130154900-0401.html",
+          "title": "吉林省发布寒潮蓝色预警信号",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "国家预警信息发布中心同题页面，15:49发布。"
+        }
+      ],
+      "story_identity": "jilin-cold-wave-blue-warning-nov30",
+      "summary": "吉林省气象台发布寒潮蓝色预警：多地最低气温将下降6至8℃，部分地区降幅约10℃，并伴有大风。公众注意添衣保暖，农业和设施农业需防范低温冻害。",
+      "topic": "自然灾害"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🛵私改电动自行车为何屡禁不止",
+      "heat_rank": 8,
+      "id": "2026-12-01-illegal-ebike-modification-investigation",
+      "occurred_at": "2026-11-30T07:38:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "改装认定和处罚标准以公安交管、市场监管部门规定为准。"
+      },
+      "scope": "domestic",
+      "score": 84,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 15,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "人民日报",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193817.html",
+          "title": "私改电动自行车，为何屡禁不止（金台视线）",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "人民日报11月30日第07版调查报道。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
+          "title": "私改电动自行车，为何屡禁不止",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "中新网转载，发布于2026-11-30 07:38。"
+        }
+      ],
+      "story_identity": "illegal-ebike-modification-investigation",
+      "summary": "媒体调查发现私改电动自行车仍存在强光灯泛滥、门店解限速、标准衔接空白等问题，部分门店提供“到店包改”服务。监管持续加力，消费者切勿为一时方便私自改装，以免影响安全和保修。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏓国乒混团世界杯三连胜",
+      "heat_rank": 9,
+      "id": "2026-12-01-china-ittf-mixed-team-world-cup-third-win",
+      "occurred_at": "2026-11-30T22:18:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "后续赛程和对阵以国际乒联及组委会公布为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 33,
+        "freshness": 20,
+        "everyday_relevance": 16,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740317.shtml",
+          "title": "国际乒联混团世界杯：中国队8比1胜中国香港队",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "确认三连胜赛果与比分，发布于2026-11-30 22:18。"
+        }
+      ],
+      "story_identity": "china-ittf-mixed-team-world-cup-third-win",
+      "summary": "国际乒联混合团体世界杯小组赛，中国队8比1战胜中国香港队，取得三连胜，三场小组赛均以8比1获胜，提前锁定出线。混团世界杯在成都举行，赛事持续至本周末。",
+      "topic": "文化体育"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🌤️南方多地或创12月最暖纪录",
+      "heat_rank": 10,
+      "id": "2026-12-01-south-china-december-warm-records-forecast",
+      "occurred_at": "2026-11-30T08:34:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "升温幅度和极值以中央气象台及地方气象台最新预报为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 27,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 13
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
+          "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+          "captured_at": "2026-12-01T06:39:49+08:00",
+          "note": "中国天气网稿经中新网刊发，确认升温趋势与峰值时段，发布于2026-11-30 08:34。"
+        }
+      ],
+      "story_identity": "south-china-december-warm-records-forecast",
+      "summary": "气象部门预报：本周全国大部晴朗干燥，南方多地将挑战12月最暖纪录，武汉、长沙等城市最高气温可能突破历史同期极值，并给出两段升温峰值时段。早晚温差大，注意及时增减衣物。",
+      "topic": "自然灾害"
+    }
+  ],
+  "policy_version": "v3-domestic-majority",
+  "rubric_version": "v3-domestic-majority",
+  "run_report": {
+    "candidates_scanned": 53,
+    "dropped_capacity": 11,
+    "dropped_low_confidence": 20,
+    "dropped_safety": {
+      "politics": 3,
+      "geopolitics": 2,
+      "propaganda": 2,
+      "public_safety": 1,
+      "rumor": 1,
+      "harassment": 1,
+      "illegal": 1,
+      "controversy": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 41,
+      "official_sources": 2,
+      "state_media_sources": 9,
+      "major_media_sources": 3,
+      "aggregator_sources": 0,
+      "dropped_insufficient_evidence": 0
+    },
+    "published": 10,
+    "selection": {
+      "candidate_audit": [
+        {
+          "candidate_key": "2026-12-01-medical-insurance-wallet-family-payment-full-coverage",
+          "item_id": "2026-12-01-medical-insurance-wallet-family-payment-full-coverage",
+          "occurred_at": "2026-11-30T13:31:06+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 93,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "medical-insurance-wallet-family-payment-full-coverage",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-01-student-stationery-product-quality-sample-inspection",
+          "item_id": "2026-12-01-student-stationery-product-quality-sample-inspection",
+          "occurred_at": "2026-11-30T20:58:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 92,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 14
+          },
+          "story_identity": "student-stationery-product-quality-sample-inspection",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-delivery-rider-food-safety-monitors",
+          "item_id": "2026-12-01-delivery-rider-food-safety-monitors",
+          "occurred_at": "2026-11-30T21:45:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "delivery-rider-food-safety-monitors",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-home-repair-price-traps-consumer-warning",
+          "item_id": "2026-12-01-home-repair-price-traps-consumer-warning",
+          "occurred_at": "2026-11-30T10:05:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 89,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 13
+          },
+          "story_identity": "home-repair-price-traps-consumer-warning",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-domestic-airline-fuel-surcharge-dec5-adjustment",
+          "item_id": "2026-12-01-domestic-airline-fuel-surcharge-dec5-adjustment",
+          "occurred_at": "2026-11-30T17:39:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 88,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "domestic-airline-fuel-surcharge-dec5-adjustment",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-gold-jewelry-price-returns-above-1100-yuan",
+          "item_id": "2026-12-01-gold-jewelry-price-returns-above-1100-yuan",
+          "occurred_at": "2026-11-30T16:00:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "gold-jewelry-price-returns-above-1100-yuan",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-jilin-cold-wave-blue-warning-nov30",
+          "item_id": "2026-12-01-jilin-cold-wave-blue-warning-nov30",
+          "occurred_at": "2026-11-30T15:49:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 85,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "jilin-cold-wave-blue-warning-nov30",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-12-01-illegal-ebike-modification-investigation",
+          "item_id": "2026-12-01-illegal-ebike-modification-investigation",
+          "occurred_at": "2026-11-30T07:38:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 15,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "illegal-ebike-modification-investigation",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-china-ittf-mixed-team-world-cup-third-win",
+          "item_id": "2026-12-01-china-ittf-mixed-team-world-cup-third-win",
+          "occurred_at": "2026-11-30T22:18:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "china-ittf-mixed-team-world-cup-third-win",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-01-south-china-december-warm-records-forecast",
+          "item_id": "2026-12-01-south-china-december-warm-records-forecast",
+          "occurred_at": "2026-11-30T08:34:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 13
+          },
+          "story_identity": "south-china-december-warm-records-forecast",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-12-01-xinjiang-employee-long-term-care-insurance-enrollment",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T20:46:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 13
+          },
+          "story_identity": "xinjiang-employee-long-term-care-insurance-enrollment",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-01-hefei-bengbu-hsr-350kmh-operation",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T20:42:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 13
+          },
+          "story_identity": "hefei-bengbu-hsr-350kmh-operation",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-pingyao-meatball-workshop-closure",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T11:08:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 81,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "pingyao-meatball-workshop-closure",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-medical-companion-certification-fee-traps",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T16:56:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 16,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "medical-companion-certification-fee-traps",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-low-quality-low-price-enforcement-cases",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T15:42:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "low-quality-low-price-enforcement-cases",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-social-media-account-trading-investigation",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T21:55:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 16,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "social-media-account-trading-investigation",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-off-hours-work-messages-labor-rights",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T07:32:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 13,
+            "everyday_relevance": 24,
+            "evidence": 13
+          },
+          "story_identity": "off-hours-work-messages-labor-rights",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-xiongxin-hsr-hebei-integrated-testing",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T09:10:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "xiongxin-hsr-hebei-integrated-testing",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-jinan-adds-100000-school-places",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T20:01:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 18,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "jinan-adds-100000-school-places",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-12-01-destination-free-cruise-regular-operations",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T14:51:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 18,
+            "everyday_relevance": 20,
+            "evidence": 13
+          },
+          "story_identity": "destination-free-cruise-regular-operations",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-tong-su-jia-yong-hsr-tunnels-complete",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-11-30T09:17:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 19,
+            "everyday_relevance": 19,
+            "evidence": 14
+          },
+          "story_identity": "tong-su-jia-yong-hsr-tunnels-complete",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-individual-income-tax-deduction-confirmation-2027",
+          "drop_reason": "评估时钟下事件年龄已超24小时，仅达relaxed_48h，不跨层入选",
+          "occurred_at": "2026-11-30T05:58:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 92,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 19,
+            "everyday_relevance": 25,
+            "evidence": 14
+          },
+          "story_identity": "individual-income-tax-deduction-confirmation-2027",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-01-schools-delay-arrival-cancel-morning-reading",
+          "drop_reason": "评估时钟下事件年龄已超24小时，仅达relaxed_48h",
+          "occurred_at": "2026-11-30T06:07:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 12,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "schools-delay-arrival-cancel-morning-reading",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-12-01-ten-yuan-quick-haircut-consumer-trend",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T07:26:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 12,
+            "everyday_relevance": 23,
+            "evidence": 13
+          },
+          "story_identity": "ten-yuan-quick-haircut-consumer-trend",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-ai-homework-parent-guidance",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T07:21:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 71,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 10,
+            "everyday_relevance": 23,
+            "evidence": 13
+          },
+          "story_identity": "ai-homework-parent-guidance",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-01-glucosamine-joint-supplement-risks",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T15:18:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 14,
+            "everyday_relevance": 23,
+            "evidence": 13
+          },
+          "story_identity": "glucosamine-joint-supplement-risks",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-01-parainfluenza-children-health-guidance",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T14:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 14,
+            "everyday_relevance": 24,
+            "evidence": 13
+          },
+          "story_identity": "parainfluenza-children-health-guidance",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-01-blue-light-glasses-lutein-spray-myths",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T10:48:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 21,
+            "freshness": 15,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "blue-light-glasses-lutein-spray-myths",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-01-guangdong-generative-ai-service-registrations",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T13:26:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 21,
+            "freshness": 18,
+            "everyday_relevance": 18,
+            "evidence": 13
+          },
+          "story_identity": "guangdong-generative-ai-service-registrations",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-01-yinchuan-winter-cultural-tourism-events",
+          "drop_reason": "relaxed_48h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T22:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 18,
+            "everyday_relevance": 20,
+            "evidence": 13
+          },
+          "story_identity": "yinchuan-winter-cultural-tourism-events",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-01-fuzhou-peak-bus-routes-termination",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 15,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "fuzhou-peak-bus-routes-termination",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-slow-driving-traffic-governance",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T07:50:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 10,
+            "everyday_relevance": 23,
+            "evidence": 13
+          },
+          "story_identity": "slow-driving-traffic-governance",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-aging-friendly-home-renovation-assessment",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T11:30:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 67,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 12,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "aging-friendly-home-renovation-assessment",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-01-china-outdoor-sports-participation-500-million",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T07:44:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 66,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 12,
+            "everyday_relevance": 19,
+            "evidence": 13
+          },
+          "story_identity": "china-outdoor-sports-participation-500-million",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-01-guangxi-para-games-special-olympics-opening",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 15,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "guangxi-para-games-special-olympics-opening",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-01-yan-ziyi-world-athletics-rising-star",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 16,
+            "everyday_relevance": 16,
+            "evidence": 14
+          },
+          "story_identity": "yan-ziyi-world-athletics-rising-star",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-01-chengdu-guofeng-robot-theater-premiere",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 15,
+            "everyday_relevance": 18,
+            "evidence": 12
+          },
+          "story_identity": "chengdu-guofeng-robot-theater-premiere",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-01-k12-ai-literacy-framework-2026",
+          "drop_reason": "文件11-17落款、11-27公开，超出72小时窗口，不作为新事件入选",
+          "occurred_at": "2026-11-17T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 4,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "k12-ai-literacy-framework-2026",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-12-01-urban-rail-operation-rules-2027",
+          "drop_reason": "文件10-28落款，远超72小时窗口，11-30报道为再次解读",
+          "occurred_at": "2026-10-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 3,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "urban-rail-operation-rules-2027",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-01-elderly-microdrama-overuse-payment-risks",
+          "drop_reason": "评论提醒类内容，低于65分合格线",
+          "occurred_at": "2026-11-30T08:39:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 62,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 8,
+            "everyday_relevance": 22,
+            "evidence": 12
+          },
+          "story_identity": "elderly-microdrama-overuse-payment-risks",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-01-international-charity-bicycle-donation-2026",
+          "drop_reason": "日常相关性不足且低于65分合格线",
+          "occurred_at": "2026-11-30T13:23:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "international",
+          "score": 56,
+          "score_breakdown": {
+            "heat": 16,
+            "freshness": 13,
+            "everyday_relevance": 16,
+            "evidence": 11
+          },
+          "story_identity": "international-charity-bicycle-donation-2026",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-4",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-5",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-6",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-7",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-8",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "public_safety"
+        },
+        {
+          "candidate_key": "candidate-9",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "rumor"
+        },
+        {
+          "candidate_key": "candidate-10",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "harassment"
+        },
+        {
+          "candidate_key": "candidate-11",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "illegal"
+        },
+        {
+          "candidate_key": "candidate-12",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "controversy"
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 21,
+        "relaxed_48h": 30,
+        "relaxed_72h": 37
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 53,
+          "cumulative_unique_candidates": 53,
+          "source_scope": [
+            "新华社、人民日报、央视网、中国新闻网等中央媒体",
+            "国家医保局、教育部、交通运输部、市场监管总局等部门发布",
+            "国家预警信息发布中心与地方气象机构",
+            "北京日报等主流都市媒体"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "official",
+      "state_media",
+      "major_media"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
