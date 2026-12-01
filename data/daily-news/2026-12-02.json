@@ -1,0 +1,1207 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:40:03+08:00",
+  "items": [
+    {
+      "category": "民生社会",
+      "headline": "🍜中餐列入人类非遗代表作名录",
+      "heat_rank": 1,
+      "id": "2026-12-02-chinese-cuisine-unesco-intangible-heritage-listing",
+      "occurred_at": "2026-12-01T15:24:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "非遗保护细则和后续活动以文旅部门及新华社报道为准。"
+      },
+      "scope": "domestic",
+      "score": 89,
+      "score_breakdown": {
+        "heat": 38,
+        "freshness": 20,
+        "everyday_relevance": 16,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740647.shtml",
+          "title": "“中餐”列入人类非物质文化遗产代表作名录",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认列入名录与项目总数，发布于2026-12-01 15:24。"
+        },
+        {
+          "tier": "state_media",
+          "outlet": "新华社",
+          "url": "http://www.news.cn/politics/20261201/2bef6662416c46a98d11a5355778e126/c.html",
+          "title": "落锤时刻“中餐”列入人类非遗代表作名录",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "新华社报道评审落锤时刻，发布于2026-12-01 20:53。"
+        }
+      ],
+      "story_identity": "chinese-cuisine-unesco-intangible-heritage-listing",
+      "summary": "“中餐”正式列入人类非物质文化遗产代表作名录，评审落锤通过，我国入选联合国教科文组织非遗名录、名册项目总数达46个。从节庆宴席到家常灶台，中餐技艺与饮食智慧获得世界认可。",
+      "topic": "文化体育"
+    },
+    {
+      "category": "民生社会",
+      "headline": "📉前11月百城新房小涨、二手房跌5.48%",
+      "heat_rank": 2,
+      "id": "2026-12-02-china-100-city-home-prices-jan-nov",
+      "occurred_at": "2026-12-01T19:02:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "各城市具体走势以当地住建部门和正规统计发布为准。"
+      },
+      "scope": "domestic",
+      "score": 88,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740825.shtml",
+          "title": "前11月中国百城新房价格累计小涨 二手房价下跌",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认百城房价累计与单月数据，发布于2026-12-01 19:02。"
+        }
+      ],
+      "story_identity": "china-100-city-home-prices-jan-nov",
+      "summary": "机构数据显示，前11个月全国百城新建商品住宅价格累计小幅上涨，二手住宅均价累计下跌5.48%；仅11月单月二手房均价环比下跌0.59%。买房卖房前先看大数，别被个别挂牌价带节奏。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚨地震预警公益播发禁收费和广告",
+      "heat_rank": 3,
+      "id": "2026-12-02-china-earthquake-warning-third-party-broadcast-rules",
+      "occurred_at": "2026-12-01T22:45:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "预警信息播发渠道和权威内容以中国地震台网及应急管理部门为准。"
+      },
+      "scope": "domestic",
+      "score": 84,
+      "score_breakdown": {
+        "heat": 26,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
+          "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认播发规范要点，发布于2026-12-01 22:45。"
+        }
+      ],
+      "story_identity": "china-earthquake-warning-third-party-broadcast-rules",
+      "summary": "国家规范地震预警信息第三方播发服务：公益播发不得收取费用、不得植入广告营销，也不得篡改预警基础信息。今后通过电视、手机等渠道收到地震预警会更纯净可靠。",
+      "topic": "民生服务"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏥技术黄牛毫秒抢专家号，平台已整改",
+      "heat_rank": 4,
+      "id": "2026-12-02-shanghai-scalper-platform-remediation",
+      "occurred_at": "2026-12-01T15:52:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "挂号规则和放号安排以医院及官方挂号平台公告为准。"
+      },
+      "scope": "domestic",
+      "score": 84,
+      "score_breakdown": {
+        "heat": 32,
+        "freshness": 14,
+        "everyday_relevance": 24,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740651.shtml",
+          "title": "医院专家号秒空？起底“技术黄牛”抢号产业链",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "央视新闻稿经中新网刊发，确认判决与平台整改，发布于2026-12-01 15:52。"
+        }
+      ],
+      "story_identity": "shanghai-scalper-platform-remediation",
+      "summary": "央视起底“技术黄牛”抢号产业链：利用毫秒级抢票软件秒杀专家号并加价倒卖，相关人员已获判，挂号平台升级防护并整改。挂号难的患者可关注官方渠道放号时间，勿买高价号。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏓国乒混团世界杯一日两胜五连胜",
+      "heat_rank": 5,
+      "id": "2026-12-02-chengdu-mixed-team-world-cup-china-five-wins",
+      "occurred_at": "2026-12-01T23:12:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "后续赛程和对阵以国际乒联及组委会公布为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 20,
+        "everyday_relevance": 15,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741016.shtml",
+          "title": "成都混团世界杯：中国队一日两胜收获五连胜",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认两场赛果与五连胜，发布于2026-12-01 23:12。"
+        }
+      ],
+      "story_identity": "chengdu-mixed-team-world-cup-china-five-wins",
+      "summary": "国际乒联混合团体世界杯，中国队一日两胜：8比1胜韩国队、8比0胜英国队，收获五连胜。赛事在成都举行，国乒小组赛保持全胜战绩。",
+      "topic": "文化体育"
+    },
+    {
+      "category": "民生社会",
+      "headline": "⚽U17国足2比4负塞尔维亚止步32强",
+      "heat_rank": 6,
+      "id": "2026-12-02-china-u17-world-cup-round32-loss-serbia",
+      "occurred_at": "2026-12-01T23:47:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "赛后评价以中国足协和赛事官方发布为准。"
+      },
+      "scope": "domestic",
+      "score": 83,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 20,
+        "everyday_relevance": 15,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741030.shtml",
+          "title": "2比4，世界杯赛场，U17国足错失历史性突破",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认比分与出局结果，发布于2026-12-01 23:47。"
+        }
+      ],
+      "story_identity": "china-u17-world-cup-round32-loss-serbia",
+      "summary": "U17男足世界杯淘汰赛，中国队2比4不敌塞尔维亚队，无缘八强。这是球队时隔21年再次闯入世界大赛淘汰赛，虽未能更进一步，已写下年轻球员的新一页。",
+      "topic": "文化体育"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏠北京11月二手住宅网签环比增14.4%",
+      "heat_rank": 7,
+      "id": "2026-12-02-beijing-november-existing-home-sales-rise",
+      "occurred_at": "2026-12-01T19:08:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "网签为备案口径，实际成交价格以买卖双方合同和正规中介数据为准。"
+      },
+      "scope": "domestic",
+      "score": 80,
+      "score_breakdown": {
+        "heat": 23,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740788.shtml",
+          "title": "今年11月北京二手房网签量环比增长超14%",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "确认网签量与环比增幅，发布于2026-12-01 19:08。"
+        }
+      ],
+      "story_identity": "beijing-november-existing-home-sales-rise",
+      "summary": "北京11月二手住宅网签约1.48万套，环比增长14.4%，成交回暖但价格总体平稳。有置换计划的市民可关注年底挂牌和议价空间变化。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "👁️定轴高光美瞳走红，医生提示风险",
+      "heat_rank": 8,
+      "id": "2026-12-02-fixed-axis-highlight-contact-lens-health-risks",
+      "occurred_at": "2026-12-02T00:57:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "佩戴时长、适配和验配要求以眼科医生和正规验配机构建议为准。"
+      },
+      "scope": "domestic",
+      "score": 80,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 12,
+        "everyday_relevance": 23,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741038.shtml",
+          "title": "定轴高光美瞳，是拍照神器还是伤眼隐患？",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "总台中国之声健康调查，发布于2026-12-02 00:57。"
+        }
+      ],
+      "story_identity": "fixed-axis-highlight-contact-lens-health-risks",
+      "summary": "“定轴高光美瞳”成拍照新宠，眼科医生提示：局部加厚设计可能影响透氧、造成角膜摩擦损伤，美瞳属第三类医疗器械，务必选择正规产品并控制佩戴时长。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚗龟速车不等于安全，AI识别已上岗",
+      "heat_rank": 9,
+      "id": "2026-12-02-slow-driving-ai-enforcement-traffic-safety-explainer",
+      "occurred_at": "2026-12-01T15:12:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "限速标准和执法口径以各地公安交管部门公告为准。"
+      },
+      "scope": "domestic",
+      "score": 80,
+      "score_breakdown": {
+        "heat": 25,
+        "freshness": 18,
+        "everyday_relevance": 23,
+        "evidence": 14
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740629.shtml",
+          "title": "低速行驶≠谨慎驾驶 “龟速车”的隐患到底有多大？",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "央视新闻稿经中新网刊发，发布于2026-12-01 15:12。"
+        }
+      ],
+      "story_identity": "slow-driving-ai-enforcement-traffic-safety-explainer",
+      "summary": "全国交通安全日专题提示：低速行驶不等于谨慎驾驶，分心低速同样危险。成都用AI识别低速车，多地以无人机辅助执法，提醒司机按限速行驶、不玩手机。",
+      "topic": "交通出行"
+    },
+    {
+      "category": "民生社会",
+      "headline": "⚖️最高法发布第六批老年人权益案例",
+      "heat_rank": 10,
+      "id": "2026-12-02-supreme-court-sixth-batch-elderly-rights-cases",
+      "occurred_at": "2026-12-01T10:09:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "具体裁判规则以最高人民法院发布文本为准。"
+      },
+      "scope": "domestic",
+      "score": 80,
+      "score_breakdown": {
+        "heat": 23,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740438.shtml",
+          "title": "最高法发布老年人权益保护典型案例",
+          "captured_at": "2026-12-02T06:40:03+08:00",
+          "note": "央视新闻稿经中新网刊发，发布于2026-12-01 10:09。"
+        }
+      ],
+      "story_identity": "supreme-court-sixth-batch-elderly-rights-cases",
+      "summary": "最高人民法院发布第六批老年人权益保护典型案例，覆盖土地承包权益、意定监护、人身安全保护令及涉老诈骗等情形，为老年人维权提供司法参照。",
+      "topic": "民生服务"
+    }
+  ],
+  "policy_version": "v3-domestic-majority",
+  "rubric_version": "v3-domestic-majority",
+  "run_report": {
+    "candidates_scanned": 50,
+    "dropped_capacity": 7,
+    "dropped_low_confidence": 26,
+    "dropped_safety": {
+      "politics": 1,
+      "geopolitics": 1,
+      "propaganda": 1,
+      "public_safety": 1,
+      "rumor": 1,
+      "celebrity_dispute": 1,
+      "controversy": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 43,
+      "official_sources": 0,
+      "state_media_sources": 10,
+      "major_media_sources": 0,
+      "aggregator_sources": 0,
+      "dropped_insufficient_evidence": 0
+    },
+    "published": 10,
+    "selection": {
+      "candidate_audit": [
+        {
+          "candidate_key": "2026-12-02-chinese-cuisine-unesco-intangible-heritage-listing",
+          "item_id": "2026-12-02-chinese-cuisine-unesco-intangible-heritage-listing",
+          "occurred_at": "2026-12-01T15:24:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 89,
+          "score_breakdown": {
+            "heat": 38,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 15
+          },
+          "story_identity": "chinese-cuisine-unesco-intangible-heritage-listing",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-china-100-city-home-prices-jan-nov",
+          "item_id": "2026-12-02-china-100-city-home-prices-jan-nov",
+          "occurred_at": "2026-12-01T19:02:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 88,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "china-100-city-home-prices-jan-nov",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-china-earthquake-warning-third-party-broadcast-rules",
+          "item_id": "2026-12-02-china-earthquake-warning-third-party-broadcast-rules",
+          "occurred_at": "2026-12-01T22:45:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "china-earthquake-warning-third-party-broadcast-rules",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-shanghai-scalper-platform-remediation",
+          "item_id": "2026-12-02-shanghai-scalper-platform-remediation",
+          "occurred_at": "2026-12-01T15:52:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 14,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "shanghai-scalper-platform-remediation",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-chengdu-mixed-team-world-cup-china-five-wins",
+          "item_id": "2026-12-02-chengdu-mixed-team-world-cup-china-five-wins",
+          "occurred_at": "2026-12-01T23:12:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "chengdu-mixed-team-world-cup-china-five-wins",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-china-u17-world-cup-round32-loss-serbia",
+          "item_id": "2026-12-02-china-u17-world-cup-round32-loss-serbia",
+          "occurred_at": "2026-12-01T23:47:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "china-u17-world-cup-round32-loss-serbia",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-beijing-november-existing-home-sales-rise",
+          "item_id": "2026-12-02-beijing-november-existing-home-sales-rise",
+          "occurred_at": "2026-12-01T19:08:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "beijing-november-existing-home-sales-rise",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-fixed-axis-highlight-contact-lens-health-risks",
+          "item_id": "2026-12-02-fixed-axis-highlight-contact-lens-health-risks",
+          "occurred_at": "2026-12-02T00:57:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 12,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "fixed-axis-highlight-contact-lens-health-risks",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-slow-driving-ai-enforcement-traffic-safety-explainer",
+          "item_id": "2026-12-02-slow-driving-ai-enforcement-traffic-safety-explainer",
+          "occurred_at": "2026-12-01T15:12:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 18,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "slow-driving-ai-enforcement-traffic-safety-explainer",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-02-supreme-court-sixth-batch-elderly-rights-cases",
+          "item_id": "2026-12-02-supreme-court-sixth-batch-elderly-rights-cases",
+          "occurred_at": "2026-12-01T10:09:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "supreme-court-sixth-batch-elderly-rights-cases",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-china-farm-wholesale-price-index-dec1",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-01T14:00:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 21,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "china-farm-wholesale-price-index-dec1",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-china-hiv-one-stop-care-service-network",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-02T01:31:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 18,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "china-hiv-one-stop-care-service-network",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-yaowenjiaozi-2026-top-ten-buzzwords",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-01T14:22:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "yaowenjiaozi-2026-top-ten-buzzwords",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-poyang-lake-below-ten-meter-low-water-level",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-01T10:00:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 77,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 19,
+            "evidence": 14
+          },
+          "story_identity": "poyang-lake-below-ten-meter-low-water-level",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-12-02-consumer-business-invoice-tax-compliance-warning",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-02T01:18:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 77,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 12,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "consumer-business-invoice-tax-compliance-warning",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-china-cdc-seasonal-flu-vaccine-guidance",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-01T10:03:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 77,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 12,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "china-cdc-seasonal-flu-vaccine-guidance",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-elderly-identity-misused-online-shops-platform-fix",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-01T13:32:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 14,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "elderly-identity-misused-online-shops-platform-fix",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-shanghai-metro-fare-adjustment-effective-dec1",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 89,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "shanghai-metro-fare-adjustment-effective-dec1",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-02-2027-china-iit-special-deduction-confirmation-opens",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 95,
+          "score_breakdown": {
+            "heat": 36,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 14
+          },
+          "story_identity": "2027-china-iit-special-deduction-confirmation-opens",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-yunnan-disability-assistive-device-target-2030",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "yunnan-disability-assistive-device-target-2030",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-hangzhou-airport-t4-south-opens-smart-services",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "hangzhou-airport-t4-south-opens-smart-services",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-02-hk-chinese-medicine-hospital-five-specialties",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 14
+          },
+          "story_identity": "hk-chinese-medicine-hospital-five-specialties",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-change6-lunar-soil-free-shanghai-exhibit-opens",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "change6-lunar-soil-free-shanghai-exhibit-opens",
+          "topic": "太空航天"
+        },
+        {
+          "candidate_key": "2026-12-02-huangshan-west-sea-canyon-tiandu-winter-closure",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 14
+          },
+          "story_identity": "huangshan-west-sea-canyon-tiandu-winter-closure",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-02-joy-longjiang-inbound-tourism-app-launches",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "joy-longjiang-inbound-tourism-app-launches",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-02-guangdong-hong-kong-dongjiang-water-price-agreement",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 19,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "guangdong-hong-kong-dongjiang-water-price-agreement",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-guangdong-hiv-cases-maternal-transmission-zero",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 72,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "guangdong-hiv-cases-maternal-transmission-zero",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-zhejiang-hiv-new-reports-seven-year-decline",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 16,
+            "freshness": 20,
+            "everyday_relevance": 20,
+            "evidence": 14
+          },
+          "story_identity": "zhejiang-hiv-new-reports-seven-year-decline",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-chengdu-chrysanthemum-show-free-plants-residents",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "chengdu-chrysanthemum-show-free-plants-residents",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-guangdong-ai-campus-canteen-supervision-report",
+          "drop_reason": "既有监管实践综述，非当日新政策，按relaxed_72h处理",
+          "occurred_at": "2026-12-01T10:34:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 10,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "guangdong-ai-campus-canteen-supervision-report",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-02-hangzhou-elderly-child-public-health-briefing",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 16,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "hangzhou-elderly-child-public-health-briefing",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-yinchuan-volunteer-service-regulation-announced",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "yinchuan-volunteer-service-regulation-announced",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-china-southern-guangzhou-kathmandu-extra-flights",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T20:26:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "international",
+          "score": 66,
+          "score_breakdown": {
+            "heat": 17,
+            "freshness": 17,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "china-southern-guangzhou-kathmandu-extra-flights",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-02-new-employment-workers-charity-movie-month",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 17,
+            "everyday_relevance": 20,
+            "evidence": 15
+          },
+          "story_identity": "new-employment-workers-charity-movie-month",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-ding-junhui-uk-championship-comeback-last16",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-11-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 16,
+            "everyday_relevance": 15,
+            "evidence": 14
+          },
+          "story_identity": "ding-junhui-uk-championship-comeback-last16",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-overage-worker-fake-outsourcing-work-injury-liability",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-01T13:11:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 12,
+            "everyday_relevance": 23,
+            "evidence": 14
+          },
+          "story_identity": "overage-worker-fake-outsourcing-work-injury-liability",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-skills-evaluation-regulation-consultation-nov12",
+          "drop_reason": "人社部11-12已启动征求意见，超出72小时窗口，12-01报道为再解读",
+          "occurred_at": "2026-11-12T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 66,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 3,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "skills-evaluation-regulation-consultation-nov12",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-online-loan-inducing-marketing-phrases-recheck",
+          "drop_reason": "复查为11-29，按事件日计已超72小时窗口边界，不作为新事件",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 74,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 8,
+            "everyday_relevance": 24,
+            "evidence": 14
+          },
+          "story_identity": "online-loan-inducing-marketing-phrases-recheck",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-02-fuquan-township-hospital-dialysis-room-photo-report",
+          "drop_reason": "血透室2025年12月已开设，本次为图片报道而非新开设，低于65分",
+          "occurred_at": "2025-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 54,
+          "score_breakdown": {
+            "heat": 15,
+            "freshness": 4,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "fuquan-township-hospital-dialysis-room-photo-report",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-02-teacher-interview-schedule-reminder-not-new",
+          "drop_reason": "10-30公告已有安排，12-01仅为考前提醒，超出72小时窗口",
+          "occurred_at": "2026-10-30T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 69,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 3,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "teacher-interview-schedule-reminder-not-new",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-12-02-beijing-recycled-packaging-public-benches-report",
+          "drop_reason": "48把座椅为今年以来配置，非单日新增，低于65分合格线",
+          "occurred_at": "2026-12-01T08:55:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 59,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 8,
+            "everyday_relevance": 19,
+            "evidence": 14
+          },
+          "story_identity": "beijing-recycled-packaging-public-benches-report",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-02-shanghai-tower-autism-charity-climb-nov29",
+          "drop_reason": "活动实际发生于11-29，低于65分合格线",
+          "occurred_at": "2026-11-29T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 55,
+          "score_breakdown": {
+            "heat": 15,
+            "freshness": 10,
+            "everyday_relevance": 17,
+            "evidence": 13
+          },
+          "story_identity": "shanghai-tower-autism-charity-climb-nov29",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-02-railway-standardization-plan-original-october",
+          "drop_reason": "2026年10月已审印，远超72小时窗口，12-01为公开解读",
+          "occurred_at": "2026-10-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 53,
+          "score_breakdown": {
+            "heat": 18,
+            "freshness": 3,
+            "everyday_relevance": 18,
+            "evidence": 14
+          },
+          "story_identity": "railway-standardization-plan-original-october",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-4",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "public_safety"
+        },
+        {
+          "candidate_key": "candidate-5",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "rumor"
+        },
+        {
+          "candidate_key": "candidate-6",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "celebrity_dispute"
+        },
+        {
+          "candidate_key": "candidate-7",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "controversy"
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 17,
+        "relaxed_48h": 28,
+        "relaxed_72h": 36
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 50,
+          "cumulative_unique_candidates": 50,
+          "source_scope": [
+            "中新网12月1—2日滚动国内、社会、财经、教育、体育新闻",
+            "新华社、人民网、央视网公开页",
+            "人社部、教育部教育考试院官网交叉核验",
+            "国家预警信息发布与地震、气象官方渠道"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "state_media"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
