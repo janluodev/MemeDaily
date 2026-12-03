@@ -1,0 +1,1085 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:48:54+08:00",
+  "items": [
+    {
+      "category": "民生社会",
+      "headline": "🤧流感进入中流行期，南北省份阳性率继续上升",
+      "heat_rank": 1,
+      "id": "2026-12-04-influenza-midlevel-dec3",
+      "occurred_at": "2026-12-03T22:51:07+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "流感流行趋势和用药指导以疾控部门及医疗机构最新提示为准。"
+      },
+      "scope": "domestic",
+      "score": 95,
+      "score_breakdown": {
+        "heat": 36,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/12/03/ARTIA035Sf8uIX5JxeXrZjFZ261203.shtml",
+          "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认中流行期、阳性率与优势毒株，发布于2026-12-03 22:51。"
+        }
+      ],
+      "story_identity": "influenza-midlevel-dec3",
+      "summary": "中国疾控中心最新监测显示，流感病毒检测阳性率继续上升，流感进入中流行期，当前以甲型H1N1为主占73.8%，未发现未知病原体。高危人群及早就医、及时接种疫苗，注意通风和手卫生。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🤰孕前检查和叶酸服务扩至城乡居民",
+      "heat_rank": 2,
+      "id": "2026-12-04-prenatal-care-urban-rural-expansion",
+      "occurred_at": "2026-12-03T17:42:55+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "免费服务申请条件和办理流程以当地妇幼保健机构及卫生健康部门通知为准。"
+      },
+      "scope": "domestic",
+      "score": 94,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央广网",
+          "url": "https://www.cnr.cn/newscenter/native/gd/kx/20261203/t20261203_527891434.shtml",
+          "title": "国家卫生健康委发布《优生优育服务规范》",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "央视新闻稿经央广网刊发，确认服务扩围，发布于2026-12-03 17:42。"
+        }
+      ],
+      "story_identity": "prenatal-care-urban-rural-expansion",
+      "summary": "国家卫生健康委发布优生优育服务规范：免费孕前优生健康检查和叶酸补充服务由农村居民扩展到城乡居民，备孕夫妇及新生儿每孩次可享一次免费服务，四个相关项目实现整合。",
+      "topic": "健康医疗"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🧣困难群众取暖救助来了，“助扶万家”启动",
+      "heat_rank": 3,
+      "id": "2026-12-04-winter-relief-assist-wanjia",
+      "occurred_at": "2026-12-03T10:16:13+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "救助对象范围、申请方式以各地民政部门及社区（村）通知为准。"
+      },
+      "scope": "domestic",
+      "score": 92,
+      "score_breakdown": {
+        "heat": 32,
+        "freshness": 20,
+        "everyday_relevance": 25,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央广网",
+          "url": "https://www.cnr.cn/newscenter/native/gd/20261203/t20261203_527890990.shtml",
+          "title": "七项重点任务 民政部部署做好岁末年初困难群众兜底保障工作",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认专项行动时间和内容，发布于2026-12-03 10:16。"
+        }
+      ],
+      "story_identity": "winter-relief-assist-wanjia",
+      "summary": "民政部部署岁末年初困难群众兜底保障，即日起至2027年3月15日开展“助扶万家”专项行动，包含取暖救助、临时救助、价格补贴联动和求助热线等七项重点任务。",
+      "topic": "民生服务"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🌙12月四次冷空气排期公布，超强厄尔尼诺处于峰值",
+      "heat_rank": 4,
+      "id": "2026-12-04-el-nino-four-cold-waves-dec",
+      "occurred_at": "2026-12-03T16:49:18+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "冷空气具体强度和时段以中央气象台逐日预报为准。"
+      },
+      "scope": "domestic",
+      "score": 90,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 20,
+        "everyday_relevance": 21,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "新华社",
+          "url": "https://www.news.cn/politics/20261203/14d53dab4e4d498393907342a3b69134/c.html",
+          "title": "超强厄尔尼诺峰值状态将持续 本月将有4次冷空气",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认峰值状态与四次冷空气排期，发布于2026-12-03 16:49。"
+        }
+      ],
+      "story_identity": "el-nino-four-cold-waves-dec",
+      "summary": "中国气象局发布会介绍：超强厄尔尼诺处于峰值状态并将持续，12月预计有4次冷空气过程，其中4—8日首轮强度偏强。今冬气温起伏大，注意阶段性防寒和能源、农业预案。",
+      "topic": "自然灾害"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚫八类保险销售套路被点名，避坑清单收好",
+      "heat_rank": 5,
+      "id": "2026-12-04-insurance-eight-sales-risks",
+      "occurred_at": "2026-12-03T09:57:00+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "不当销售认定和投诉渠道以金融监管总局及12378热线指引为准。"
+      },
+      "scope": "domestic",
+      "score": 90,
+      "score_breakdown": {
+        "heat": 33,
+        "freshness": 20,
+        "everyday_relevance": 24,
+        "evidence": 13
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网财经",
+          "url": "https://finance.cctv.com/2026/12/03/ARTIRF8Ms9PlVRAUzHfzQJWa261203.shtml",
+          "title": "监管点名8类保险销售套路，这份避坑清单请收好",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "21世纪经济报道经央视网财经刊发，确认八类行为清单，发布于2026-12-03 09:57。"
+        }
+      ],
+      "story_identity": "insurance-eight-sales-risks",
+      "summary": "监管点名八类保险不当销售行为，涉及低价引流、默认续保、免密代扣以及众筹平台误导等场景。投保前看清条款主体，定期核对账单，遇到误购可依法退保退费。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🏊张展硕破男子400米自由泳世界纪录",
+      "heat_rank": 6,
+      "id": "2026-12-04-zhang-zhanshuo-400free-world-record",
+      "occurred_at": "2026-12-03T21:06:19+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "后续赛程和奖牌榜以国际泳联及新华社报道为准。"
+      },
+      "scope": "domestic",
+      "score": 88,
+      "score_breakdown": {
+        "heat": 37,
+        "freshness": 20,
+        "everyday_relevance": 16,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "新华社",
+          "url": "https://www.news.cn/20261203/b11188cf27654f3d9cc42e1a2985a811/c.html",
+          "title": "第二金！破世界纪录！张展硕问鼎短池世锦赛男子400米自由泳",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认成绩与纪录，发布于2026-12-03 21:06。"
+        }
+      ],
+      "story_identity": "zhang-zhanshuo-400free-world-record",
+      "summary": "北京短池游泳世锦赛，张展硕以3分31秒81打破男子400米自由泳世界纪录并夺冠，为中国队赢得本届第二枚金牌。此前唐钱婷已夺得中国队首金。",
+      "topic": "文化体育"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🍲三季度食品抽检合格率97.54%",
+      "heat_rank": 7,
+      "id": "2026-12-04-food-sampling-q3-97-54",
+      "occurred_at": "2026-12-03T18:04:48+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "不合格批次明细以市场监管总局及属地监管部门通报为准。"
+      },
+      "scope": "domestic",
+      "score": 87,
+      "score_breakdown": {
+        "heat": 29,
+        "freshness": 20,
+        "everyday_relevance": 23,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/12/03/ARTItP1FbKamxg8maR3kC4Kl261203.shtml",
+          "title": "今年第三季度全国食品安全监督抽检合格率97.54%",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认批次总量与合格率，发布于2026-12-03 18:04。"
+        }
+      ],
+      "story_identity": "food-sampling-q3-97-54",
+      "summary": "市场监管总局通报：今年第三季度全国食品安全监督抽检完成218.4万批次，合格率97.54%，其中大宗日常消费食品合格率99.43%，不合格产品已开展核查处置。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🔌六成新手机支持融合快充",
+      "heat_rank": 8,
+      "id": "2026-12-04-fusion-fast-charge-60pct",
+      "occurred_at": "2026-12-03T17:53:41+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "具体机型和配件兼容情况以厂商及标准组织公示为准。"
+      },
+      "scope": "domestic",
+      "score": 86,
+      "score_breakdown": {
+        "heat": 29,
+        "freshness": 20,
+        "everyday_relevance": 22,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "新华社",
+          "url": "https://www.news.cn/fortune/20261203/94bd76f9d37e4040947cd65b0ba6a688/c.html",
+          "title": "国内支持融合快充手机出货量占比达60%",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认占比与企业、产品规模，发布于2026-12-03 17:53。"
+        }
+      ],
+      "story_identity": "fusion-fast-charge-60pct",
+      "summary": "国内支持融合快充的手机出货量占比已达60%，近50家企业、300余款产品符合标准，跨品牌充电互通持续推进，消费者未来有望一根线充所有设备。",
+      "topic": "科技AI"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🚗新能源车智能化体验成短板",
+      "heat_rank": 9,
+      "id": "2026-12-04-nev-user-satisfaction-80",
+      "occurred_at": "2026-12-03T18:04:02+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "测评样本和指标口径以测评机构发布为准。"
+      },
+      "scope": "domestic",
+      "score": 86,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 20,
+        "everyday_relevance": 21,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "央视网",
+          "url": "https://news.cctv.com/2026/12/03/ARTIMblNOxOEoALqGKMOqdFW261203.shtml",
+          "title": "新能源汽车用户满意度80分持平 智能化体验需完善",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "央视新闻稿经央视网刊发，确认满意度与抱怨率变化，发布于2026-12-03 18:04。"
+        }
+      ],
+      "story_identity": "nev-user-satisfaction-80",
+      "summary": "最新测评显示，新能源汽车用户满意度为80分与上年持平，智能化体验成为主要短板，抱怨率同比增加5个百分点，集中在智能驾驶、智能座舱和售后服务环节。",
+      "topic": "消费就业"
+    },
+    {
+      "category": "民生社会",
+      "headline": "🥇唐钱婷夺中国队首金",
+      "heat_rank": 10,
+      "id": "2026-12-04-tang-qianting-100breast-gold",
+      "occurred_at": "2026-12-03T20:16:28+08:00",
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "后续赛程以国际泳联及新华社报道为准。"
+      },
+      "scope": "domestic",
+      "score": 85,
+      "score_breakdown": {
+        "heat": 35,
+        "freshness": 20,
+        "everyday_relevance": 15,
+        "evidence": 15
+      },
+      "sources": [
+        {
+          "tier": "state_media",
+          "outlet": "新华社",
+          "url": "https://www.news.cn/20261203/45e55b70e2334ac5b61b5925328fd975/c.html",
+          "title": "唐钱婷夺得北京短池世锦赛中国队首金",
+          "captured_at": "2026-12-04T06:48:54+08:00",
+          "note": "确认决赛夺冠与半决赛纪录，发布于2026-12-03 20:16。"
+        }
+      ],
+      "story_identity": "tang-qianting-100breast-gold",
+      "summary": "北京短池游泳世锦赛，唐钱婷在女子100米蛙泳决赛夺冠，为中国队赢得首枚金牌；此前她在半决赛已打破尘封13年的世界纪录。",
+      "topic": "文化体育"
+    }
+  ],
+  "policy_version": "v3-domestic-majority",
+  "rubric_version": "v3-domestic-majority",
+  "run_report": {
+    "candidates_scanned": 47,
+    "dropped_capacity": 6,
+    "dropped_low_confidence": 19,
+    "dropped_safety": {
+      "politics": 2,
+      "geopolitics": 3,
+      "propaganda": 3,
+      "public_safety": 1,
+      "rumor": 1,
+      "celebrity_dispute": 1,
+      "controversy": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 35,
+      "official_sources": 0,
+      "state_media_sources": 10,
+      "major_media_sources": 0,
+      "aggregator_sources": 0,
+      "dropped_insufficient_evidence": 0
+    },
+    "published": 10,
+    "selection": {
+      "candidate_audit": [
+        {
+          "candidate_key": "2026-12-04-influenza-midlevel-dec3",
+          "item_id": "2026-12-04-influenza-midlevel-dec3",
+          "occurred_at": "2026-12-03T22:51:07+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 95,
+          "score_breakdown": {
+            "heat": 36,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "influenza-midlevel-dec3",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-04-prenatal-care-urban-rural-expansion",
+          "item_id": "2026-12-04-prenatal-care-urban-rural-expansion",
+          "occurred_at": "2026-12-03T17:42:55+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 94,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "prenatal-care-urban-rural-expansion",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-04-winter-relief-assist-wanjia",
+          "item_id": "2026-12-04-winter-relief-assist-wanjia",
+          "occurred_at": "2026-12-03T10:16:13+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 92,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 20,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "winter-relief-assist-wanjia",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-04-el-nino-four-cold-waves-dec",
+          "item_id": "2026-12-04-el-nino-four-cold-waves-dec",
+          "occurred_at": "2026-12-03T16:49:18+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "el-nino-four-cold-waves-dec",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-12-04-insurance-eight-sales-risks",
+          "item_id": "2026-12-04-insurance-eight-sales-risks",
+          "occurred_at": "2026-12-03T09:57:00+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 20,
+            "everyday_relevance": 24,
+            "evidence": 13
+          },
+          "story_identity": "insurance-eight-sales-risks",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-zhang-zhanshuo-400free-world-record",
+          "item_id": "2026-12-04-zhang-zhanshuo-400free-world-record",
+          "occurred_at": "2026-12-03T21:06:19+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 88,
+          "score_breakdown": {
+            "heat": 37,
+            "freshness": 20,
+            "everyday_relevance": 16,
+            "evidence": 15
+          },
+          "story_identity": "zhang-zhanshuo-400free-world-record",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-food-sampling-q3-97-54",
+          "item_id": "2026-12-04-food-sampling-q3-97-54",
+          "occurred_at": "2026-12-03T18:04:48+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 87,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 20,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "food-sampling-q3-97-54",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-fusion-fast-charge-60pct",
+          "item_id": "2026-12-04-fusion-fast-charge-60pct",
+          "occurred_at": "2026-12-03T17:53:41+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "fusion-fast-charge-60pct",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-04-nev-user-satisfaction-80",
+          "item_id": "2026-12-04-nev-user-satisfaction-80",
+          "occurred_at": "2026-12-03T18:04:02+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 86,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "nev-user-satisfaction-80",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-tang-qianting-100breast-gold",
+          "item_id": "2026-12-04-tang-qianting-100breast-gold",
+          "occurred_at": "2026-12-03T20:16:28+08:00",
+          "outcome": "selected",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 85,
+          "score_breakdown": {
+            "heat": 35,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 15
+          },
+          "story_identity": "tang-qianting-100breast-gold",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-veterans-17k-central-soe-jobs",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-03T18:00:06+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 15
+          },
+          "story_identity": "veterans-17k-central-soe-jobs",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-table-tennis-eight-wins",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-03T21:11:04+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 84,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 20,
+            "everyday_relevance": 15,
+            "evidence": 15
+          },
+          "story_identity": "table-tennis-eight-wins",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-graduate-job-scam-warning",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-03T20:42:05+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 20,
+            "everyday_relevance": 22,
+            "evidence": 14
+          },
+          "story_identity": "graduate-job-scam-warning",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-shenzhen-10-senior-communities",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-04T00:01:42+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 79,
+          "score_breakdown": {
+            "heat": 24,
+            "freshness": 20,
+            "everyday_relevance": 21,
+            "evidence": 14
+          },
+          "story_identity": "shenzhen-10-senior-communities",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-04-tiletamine-vet-drug-controls",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-03T16:56:32+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 20,
+            "everyday_relevance": 17,
+            "evidence": 15
+          },
+          "story_identity": "tiletamine-vet-drug-controls",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-04-xinjiang-fog-yellow-alert",
+          "drop_reason": "strict_24h合格，按总分排序超出10条容量上限",
+          "occurred_at": "2026-12-04T03:00:00+08:00",
+          "outcome": "dropped_capacity",
+          "qualification_tier": "strict_24h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 76,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 20,
+            "everyday_relevance": 18,
+            "evidence": 15
+          },
+          "story_identity": "xinjiang-fog-yellow-alert",
+          "topic": "自然灾害"
+        },
+        {
+          "candidate_key": "2026-12-04-low-gi-label-investigation",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-03T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 17,
+            "everyday_relevance": 22,
+            "evidence": 13
+          },
+          "story_identity": "low-gi-label-investigation",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-movie-new-year-boxoffice-150m",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-03T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 17,
+            "everyday_relevance": 18,
+            "evidence": 15
+          },
+          "story_identity": "movie-new-year-boxoffice-150m",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-responsive-bus-stops",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-03T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 78,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 17,
+            "everyday_relevance": 21,
+            "evidence": 13
+          },
+          "story_identity": "responsive-bus-stops",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-shanghai-metro-21-new-trains",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-03T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 77,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 17,
+            "everyday_relevance": 21,
+            "evidence": 13
+          },
+          "story_identity": "shanghai-metro-21-new-trains",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-railway-fare-minimum-mileage",
+          "drop_reason": "仅日期无法确认24h内时点，按relaxed_48h保守定级，不跨层入选",
+          "occurred_at": "2026-12-02T08:48:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_48h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 90,
+          "score_breakdown": {
+            "heat": 35,
+            "freshness": 16,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "railway-fare-minimum-mileage",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-cherries-first-sea-shipment",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-02T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 15,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "cherries-first-sea-shipment",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-beijing-15year-special-ed",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-02T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 15,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "beijing-15year-special-ed",
+          "topic": "教育考试"
+        },
+        {
+          "candidate_key": "2026-12-04-fuzhou-metro-east-extension",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-01T09:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 80,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 13,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "fuzhou-metro-east-extension",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-chang-bingyu-uk-snooker-qf",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-02T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 76,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 15,
+            "everyday_relevance": 16,
+            "evidence": 15
+          },
+          "story_identity": "chang-bingyu-uk-snooker-qf",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-fifa-wwc-ticket-record",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-02T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "international",
+          "score": 73,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 15,
+            "everyday_relevance": 15,
+            "evidence": 15
+          },
+          "story_identity": "fifa-wwc-ticket-record",
+          "topic": "文化体育"
+        },
+        {
+          "candidate_key": "2026-12-04-shanghai-youth-station-5000",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-01T20:51:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 13,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "shanghai-youth-station-5000",
+          "topic": "民生服务"
+        },
+        {
+          "candidate_key": "2026-12-04-shanghai-car-subsidy-deadline",
+          "drop_reason": "relaxed_72h合格，strict_24h层已足量，不跨层入选",
+          "occurred_at": "2026-12-02T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "qualification_tier": "relaxed_72h",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 83,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 15,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "shanghai-car-subsidy-deadline",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-12306-quiet-car-optout",
+          "drop_reason": "功能12-01上线，超出72小时窗口，不作为新事件入选",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 91,
+          "score_breakdown": {
+            "heat": 38,
+            "freshness": 13,
+            "everyday_relevance": 25,
+            "evidence": 15
+          },
+          "story_identity": "12306-quiet-car-optout",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-jjj-hospital-data-sharing",
+          "drop_reason": "数据壁垒10月已打通，属稿新事旧，不作为新事件",
+          "occurred_at": "2026-10-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 75,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 5,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "jjj-hospital-data-sharing",
+          "topic": "健康医疗"
+        },
+        {
+          "candidate_key": "2026-12-04-university-free-ai-tokens",
+          "drop_reason": "已实施约十天，超出72小时窗口",
+          "occurred_at": "2026-11-23T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 4,
+            "everyday_relevance": 20,
+            "evidence": 15
+          },
+          "story_identity": "university-free-ai-tokens",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "2026-12-04-tianjin-metro-goa4",
+          "drop_reason": "开通称日前、照片运行日11-28，无法确认窗口内时点",
+          "occurred_at": "2026-11-28T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 70,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 5,
+            "everyday_relevance": 22,
+            "evidence": 15
+          },
+          "story_identity": "tianjin-metro-goa4",
+          "topic": "交通出行"
+        },
+        {
+          "candidate_key": "2026-12-04-betel-nut-minor-sales-ban",
+          "drop_reason": "监管行动自12-01，超出72小时窗口边界，不作为新事件",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 13,
+            "everyday_relevance": 23,
+            "evidence": 15
+          },
+          "story_identity": "betel-nut-minor-sales-ban",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-restaurant-privacy-court-case",
+          "drop_reason": "案例此前已公开，3日为后续综述，不作为新事件",
+          "occurred_at": "2026-12-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 82,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 13,
+            "everyday_relevance": 24,
+            "evidence": 15
+          },
+          "story_identity": "restaurant-privacy-court-case",
+          "topic": "消费就业"
+        },
+        {
+          "candidate_key": "2026-12-04-chinese-bci-speech-trial",
+          "drop_reason": "临床试验在9月，远超72小时窗口",
+          "occurred_at": "2026-09-01T00:00:00+08:00",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "scope": "domestic",
+          "score": 68,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 3,
+            "everyday_relevance": 18,
+            "evidence": 15
+          },
+          "story_identity": "chinese-bci-speech-trial",
+          "topic": "科技AI"
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "politics"
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-4",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-5",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "geopolitics"
+        },
+        {
+          "candidate_key": "candidate-6",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-7",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-8",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "propaganda"
+        },
+        {
+          "candidate_key": "candidate-9",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "public_safety"
+        },
+        {
+          "candidate_key": "candidate-10",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "rumor"
+        },
+        {
+          "candidate_key": "candidate-11",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "celebrity_dispute"
+        },
+        {
+          "candidate_key": "candidate-12",
+          "outcome": "dropped_safety",
+          "research_pass": 1,
+          "drop_reason": "controversy"
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 16,
+        "relaxed_48h": 21,
+        "relaxed_72h": 28
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 47,
+          "cumulative_unique_candidates": 47,
+          "source_scope": [
+            "新华社、央视网、央广网等国家级媒体",
+            "民政部、农业农村部等部门发布与转载原文",
+            "新京报、澎湃、上观、锦观等主流媒体",
+            "12306、中央气象台官方渠道"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "state_media"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
