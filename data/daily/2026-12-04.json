@@ -1,0 +1,1491 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:45:09+08:00",
+  "items": [
+    {
+      "aliases": [
+        "当你是X但你Y",
+        "当你是最终反派但你状况百出"
+      ],
+      "brand_usage": "适合角色扮演、反转剧情内容，用“当你是 X 但你 Y”做人设反差创作，不影射真实个人。",
+      "canonical_phrase": "当你是X但你Y",
+      "days_on_list": 1,
+      "fun_point": "前半句把人捧上神坛，后半句直接拽进泥里，身份越高大、状况越狼狈，反差越好笑。",
+      "id": "2026-12-04-dangni-shi-x-dan-ni-y",
+      "lifecycle": "rising",
+      "origin": "已验证：抖音 12-04 早间固定归档记录“当你是最终反派但你状况百出”仍在榜；Max3D 12-03 12:07 同题第 54、评分 109；12-03 仅为候选未上板，本站首次可见。",
+      "platform": [
+        "douyin",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "反差内容保持虚构语境，不影射真实人物或群体。"
+      },
+      "score": 93,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 30,
+        "reusability": 19,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+          "title": "抖音 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:44+08:00",
+          "note": "“当你是最终反派但你状况百出”仍在榜，承担 strict 活动。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "other",
+          "url": "https://max3d.cc/",
+          "title": "Max3D 今日热词榜",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T12:07:02+08:00",
+          "note": "同题第 54、评分 109。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "douyin",
+          "url": "https://www.douyin.com/hot/2776472",
+          "title": "当你是最终反派但你状况百出",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "公开话题入口，可抽为「当你是X但你Y」。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://tophub.today/n/K7GdaMgdQy",
+          "title": "抖音热点榜",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "约 770.3 万热度，仅辅证。"
+        }
+      ],
+      "summary": "用“当你是 X 但你 Y”把身份期待与狼狈现实对照：当你是最终反派，但你状况百出。",
+      "title": "🃏 当你是 X 但你 Y",
+      "type": "句式梗",
+      "usage": "可写“当你是学霸但你忘带笔”“当你是主厨但你忘了放盐”，把身份光环和翻车现场缝在一起。",
+      "why_spread": "已验证：抖音早间归档与 Max3D 共同提供当前热度；推测：X/Y 双槽位适配各种人设与职业，反转结构天然适合短视频。"
+    },
+    {
+      "aliases": [
+        "素不相识的X一人一句",
+        "一人一句"
+      ],
+      "brand_usage": "适合共创、接龙类内容运营，用“一人一句”发起用户接力，不做虚假合作背书。",
+      "canonical_phrase": "素不相识的X一人一句",
+      "days_on_list": 1,
+      "fun_point": "互不认识却拼出完整作品，陌生人的默契比熟人更有童话感，下一棒永远比这一棒好听。",
+      "id": "2026-12-04-suxiang-bushi-yiren-yiju",
+      "lifecycle": "rising",
+      "origin": "已验证：B站 12-04 早间固定归档收录《我乘着风飞过来》素不相识的网友一人一句列第 1；12-03 归档已收录同题；公开页另列多首同模板歌曲；本站首次可见。",
+      "platform": [
+        "bilibili",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "共创内容注意素材版权和参与者授权。"
+      },
+      "score": 93,
+      "score_breakdown": {
+        "heat": 36,
+        "freshness": 30,
+        "reusability": 18,
+        "evidence": 9
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+          "title": "B站 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:42+08:00",
+          "note": "当前归档第 1。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+          "title": "B站 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "前一归档已收录同题。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Mr1ezGEva/",
+          "title": "《我乘着风飞过来》素不相识的网友一人一句",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "公开页另列《世界赠予我的》《天地龙鳞》《海阔天空》等多首同模板作品，直接证明复用性。"
+        }
+      ],
+      "summary": "陌生人合唱、接龙、共同完成作品的标题模板：素不相识的 X，一人一句拼成一首歌。",
+      "title": "🎤 素不相识的 X 一人一句",
+      "type": "句式梗",
+      "usage": "可写“素不相识的网友一人一句，唱完这首歌”“一人一句，拼出年度回忆”，用于合唱、接龙、共创内容。",
+      "why_spread": "已验证：B站连续两日归档提供当前热度；推测：一人一句的结构天然适配接龙挑战，歌、诗、故事都能接。"
+    },
+    {
+      "aliases": [
+        "我就这样暴力长开",
+        "暴力长开"
+      ],
+      "brand_usage": "适合成长对比、妆造内容，用“暴力长开”做蜕变展示，不贬低变化前的状态。",
+      "canonical_phrase": "我就这样暴力长开",
+      "days_on_list": 1,
+      "fun_point": "“长开”配上“暴力”，把渐变夸成失控，谦虚里全是凡尔赛，越大声越好笑。",
+      "id": "2026-12-04-wo-jiu-zheyang-baoli-zhangkai",
+      "lifecycle": "rising",
+      "origin": "已验证：微博 12-04 时序归档 07:04 记录“红楼梦的小戏骨们就这样暴力长开”，热度 61 万、累计在榜 423 分钟；抖音 12-04 早间固定归档收录第一人称通用变体；11-24 仅为候选未上板，本站首次可见。",
+      "platform": [
+        "weibo",
+        "douyin",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "涉及未成年人成长话题时注意保护，不做外貌比较评判。"
+      },
+      "score": 92,
+      "score_breakdown": {
+        "heat": 34,
+        "freshness": 30,
+        "reusability": 18,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "weibo",
+          "url": "https://weibo.zhaoyizhe.com/date/20261204/",
+          "title": "2026-12-04 微博热搜时序存档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T07:04:00+08:00",
+          "note": "“红楼梦的小戏骨们就这样暴力长开”，热度 612501、累计在榜 423 分钟。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+          "title": "抖音 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:44+08:00",
+          "note": "“我就这样暴力长开”提供第一人称通用变体。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "douyin",
+          "url": "https://www.douyin.com/hot/2778437",
+          "title": "我就这样暴力长开",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "公开话题入口。"
+        }
+      ],
+      "summary": "用“暴力”夸张成长或变化：我就这样暴力长开，展示第一人称蜕变或失控式变美。",
+      "title": "🌱 我就这样暴力长开",
+      "type": "句式梗",
+      "usage": "可写“我就这样暴力长开”“颜值就这样暴力长开”，展示外貌、技能或作品的失控式成长。",
+      "why_spread": "已验证：微博时序归档与抖音归档提供双平台当前热度；推测：成长对比类内容自带传播力，句式可迁移到技能、作品、宠物等对象。"
+    },
+    {
+      "aliases": [
+        "X具象化",
+        "鹅毛大雪在阿勒泰具象化了",
+        "X在Y具象化了"
+      ],
+      "brand_usage": "适合品牌把抽象卖点落到产品细节或用户动作；避免借具体人物做未经授权的代言式表达。",
+      "canonical_phrase": "X具象化",
+      "days_on_list": 2,
+      "fun_point": "它把一本正经的抽象概念突然变成肉眼可见的证据，标题越宏大、画面越具体，反差越强。",
+      "id": "2026-08-16-x-juxianghua",
+      "lifecycle": "rising",
+      "origin": "已验证：抖音 12-04 早间固定归档记录“鹅毛大雪在阿勒泰具象化了”；Max3D 12-03 12:07 同时收录“鹅毛大雪原来是真的”和同题；历史身份沿用 08-16 的 id 与 canonical，本次为第 2 次可见上榜。",
+      "platform": [
+        "douyin",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "普通句式模板；涉及具体人物时应注意肖像、语境和授权。"
+      },
+      "score": 91,
+      "score_breakdown": {
+        "heat": 33,
+        "freshness": 30,
+        "reusability": 18,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+          "title": "抖音 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:44+08:00",
+          "note": "“鹅毛大雪在阿勒泰具象化了”，晚于 08-16 入选时钟。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "other",
+          "url": "https://max3d.cc/",
+          "title": "Max3D 今日热词榜",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T12:07:02+08:00",
+          "note": "同时收录“鹅毛大雪原来是真的”和“鹅毛大雪在阿勒泰具象化了”。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "douyin",
+          "url": "https://www.douyin.com/hot/2777446",
+          "title": "鹅毛大雪在阿勒泰具象化了",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "抽象词语落到具体雪景的公开用法。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://tophub.today/n/K7GdaMgdQy",
+          "title": "抖音热点榜",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "约 770.4 万热度，仅辅证。"
+        }
+      ],
+      "summary": "把抽象词语落到肉眼可见的人、物或画面：鹅毛大雪在阿勒泰具象化了。",
+      "title": "❄️ X 在 Y 具象化了",
+      "type": "句式梗",
+      "usage": "可写“周一困倦具象化”“执行力具象化”“松弛感具象化”，再配一张或一段能把抽象概念落到实处的画面。",
+      "why_spread": "已验证：抖音早间归档与 Max3D 提供晚于 08-16 入选时钟的新活动；推测：抽象词落地是万能 Caption，任何夸张修辞都能找个实景对号入座。"
+    },
+    {
+      "aliases": [
+        "X是你的谎言",
+        "毕业是你的谎言"
+      ],
+      "brand_usage": "适合年末自我盘点内容，用“X 是你的谎言”做计划落空的自嘲互动，不涉及真实作品评价。",
+      "canonical_phrase": "X是你的谎言",
+      "days_on_list": 1,
+      "fun_point": "把人生大事直接嫁接成名作标题，落空感被包装得文艺又宿命，越正经越好笑。",
+      "id": "2026-12-04-x-shi-nide-huangyan",
+      "lifecycle": "rising",
+      "origin": "已验证：B站 12-04 早间固定归档收录《毕业是你的谎言》；12-03 归档已收录同题；12-02 仅为候选未上板，本站首次可见。",
+      "platform": [
+        "bilibili",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "借用经典标题保持玩梗语境，不作作品评价。"
+      },
+      "score": 91,
+      "score_breakdown": {
+        "heat": 32,
+        "freshness": 30,
+        "reusability": 19,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+          "title": "B站 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:42+08:00",
+          "note": "《毕业是你的谎言》持续在榜。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+          "title": "B站 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "前一归档已收录同题。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1db1VzfEw8/",
+          "title": "《毕业是你的谎言》",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "公开视频原链；可抽象为「X是你的谎言」。"
+        }
+      ],
+      "summary": "借经典作品名解构预期落空：“毕业是你的谎言”，把某件被寄予厚望的事反转成从未兑现。",
+      "title": "🎓 X 是你的谎言",
+      "type": "句式梗",
+      "usage": "可写“减肥是你的谎言”“早睡是你的谎言”，把没兑现的期待和计划说成一场谎言。",
+      "why_spread": "已验证：B站连续两日归档提供当前热度；推测：X 槽位可装毕业、减肥、早睡等一切落空计划，年末自我清算期尤其适配。"
+    },
+    {
+      "aliases": [
+        "拿到大结果",
+        "大结果"
+      ],
+      "brand_usage": "适合轻松向、年终盘点内容，用“拿到大结果”做平凡收获的盘点互动，不夸大实际成果。",
+      "canonical_phrase": "拿到大结果",
+      "days_on_list": 15,
+      "fun_point": "成功学的宏大话术配上芝麻大的小确幸，郑重得越好笑，越像在认真生活。",
+      "id": "2026-11-02-na-dao-da-jieguo",
+      "lifecycle": "peak",
+      "origin": "已验证：Max3D 12-03 12:07 记录“峨眉山女弟子拿下峨眉刺大结果”第 74、评分 103，晚于 12-02 入选时钟；抖音 12-03 固定归档收录同题；历史身份沿用 11-02 的 id 与 canonical，本次为第 15 次可见上榜。",
+      "platform": [
+        "douyin",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "玩梗语境下不用于夸大宣传或虚假战报。"
+      },
+      "score": 90,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 30,
+        "reusability": 19,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "other",
+          "url": "https://max3d.cc/",
+          "title": "峨眉山女弟子拿下峨眉刺大结果",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T12:07:02+08:00",
+          "note": "第 74、评分 103，晚于 12-02 入选时钟。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/douyin/2026-12-03.md",
+          "title": "抖音 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "同题公开归档，补充用法。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "douyin",
+          "url": "https://www.douyin.com/hot/2776896",
+          "title": "峨眉山女弟子拿下峨眉刺大结果",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "武功成果也可称为“大结果”，提供新场景。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://www.rebang.vip/douyin/hot-search",
+          "title": "抖音热搜榜",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "约 766 万热度，仅辅证。"
+        }
+      ],
+      "summary": "把睡好、准时下班、抢到票、安全到家等平凡收获郑重结算为「拿到大结果」，反向玩梗也成立。",
+      "title": "🌾 拿到大结果",
+      "type": "口头禅梗",
+      "usage": "可写“今天没加班，拿到大结果”“睡够八小时，拿到大结果”，把小胜利包装成成功学战报。",
+      "why_spread": "已验证：Max3D 与抖音归档共同提供晚于上次入选时钟的新活动；推测：平凡收获的反向结算能覆盖打工、学习、生活各场景。"
+    },
+    {
+      "aliases": [
+        "你大爷还是你大爷",
+        "你大爷"
+      ],
+      "brand_usage": "适合实力展示类内容，用“你大爷还是你大爷”做硬核夸赞，不涉及年龄歧视。",
+      "canonical_phrase": "你大爷还是你大爷",
+      "days_on_list": 1,
+      "fun_point": "一句俗语自带江湖气，服气和调侃只隔一层，怎么说都不亏。",
+      "id": "2026-12-04-nidaye-haishi-nidaye",
+      "lifecycle": "rising",
+      "origin": "已验证：B站 12-04 早间固定归档收录《你大爷还是你大爷》第 11；12-03 归档第 2 提供持续活动；公开页约 43.3 万播放；12-03 仅为候选未上板，本站首次可见。",
+      "platform": [
+        "bilibili",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "注意语境，避免被解读为对年长者的不尊重。"
+      },
+      "score": 90,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 30,
+        "reusability": 20,
+        "evidence": 9
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+          "title": "B站 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:42+08:00",
+          "note": "当前归档第 11。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+          "title": "B站 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "前一归档第 2，提供持续活动。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV13f12zEERX/",
+          "title": "《你大爷还是你大爷》",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "公开页约 43.3 万播放；固定口头禅，不虚构新起源。"
+        }
+      ],
+      "summary": "夸老手、年长者依旧有实力：“你大爷还是你大爷”，也可作善意反讽。",
+      "title": "👴 你大爷还是你大爷",
+      "type": "口头禅梗",
+      "usage": "可写“你大爷还是你大爷，姜还是老的辣”，夸老将出马依旧能打，或调侃对方依旧强势。",
+      "why_spread": "已验证：B站连续两日归档提供当前热度；推测：老将不老话题自带爽感，可用于体育、手艺、经验等各领域。"
+    },
+    {
+      "aliases": [
+        "用X的方式打开Y",
+        "用拼豆的方式打开旅行",
+        "用AI拼豆的方式打开旅行",
+        "用猫和老鼠形式打开肥鱼"
+      ],
+      "brand_usage": "适合内容二创和风格化改编，用“用 X 的方式打开 Y”做品牌内容换风格演绎，不歪曲原作、不侵犯版权素材。",
+      "canonical_phrase": "用AI拼豆的方式打开旅行",
+      "days_on_list": 3,
+      "fun_point": "两个槽位都能换，风格越不搭越有化学反应，等于给所有旧内容发了一张重拍许可证。",
+      "id": "2026-09-07-yong-ai-pindou-dakai-lvxing",
+      "lifecycle": "rising",
+      "origin": "已验证：B站 12-04 早间固定归档记录“用猫和老鼠形式打开肥鱼”，晚于 11-29 入选时钟；12-03 归档已出现同题；历史身份沿用 09-07 的 id 与 canonical，本次为第 3 次可见上榜。",
+      "platform": [
+        "bilibili",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "改编时注意素材版权边界，避免对原作品做贬损性演绎。"
+      },
+      "score": 89,
+      "score_breakdown": {
+        "heat": 30,
+        "freshness": 30,
+        "reusability": 20,
+        "evidence": 9
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+          "title": "B站 2026-12-04 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-04T02:51:42+08:00",
+          "note": "“用猫和老鼠形式打开肥鱼”，晚于 11-29 入选时钟。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+          "title": "B站 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "前一归档已出现同题。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV15K1Yz7Ev2/",
+          "title": "用猫和老鼠形式打开肥鱼",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "证明“用 X 的方式/形式打开 Y”可跨艺术媒介复用。"
+        }
+      ],
+      "summary": "换一种艺术形式、媒介或风格重新演绎对象：“用 X 的方式打开 Y”，当前填料是猫和老鼠形式打开肥鱼。",
+      "title": "🎬 用 X 的方式打开 Y",
+      "type": "句式梗",
+      "usage": "可写“用纪录片的方式打开宿舍日常”“用新闻联播的方式打开猫的一天”，任意风格配任意对象。",
+      "why_spread": "已验证：B站连续两日归档提供新填料活动；推测：双槽位模板天然适合二创剪辑和标题党，创作与转发成本都低。"
+    },
+    {
+      "aliases": [
+        "手搓XX",
+        "手搓万物",
+        "手搓一个X"
+      ],
+      "brand_usage": "适合手工、DIY、创作过程类内容，用“手搓 XX”记录从零到一的制作过程，不夸大灯造或贬低工具价值。",
+      "canonical_phrase": "手搓XX",
+      "days_on_list": 7,
+      "fun_point": "“搓”字带着粗粝的动手感，和越做越精细的成果形成反差，越不像能搓出来的东西越有喜剧效果。",
+      "id": "2026-07-28-shoucao-xx",
+      "lifecycle": "peak",
+      "origin": "已验证：Max3D 12-03 12:07 记录“父子手搓机甲机器人太酷了”第 155、评分 89，晚于 12-02 入选时钟；B站 12-03 固定归档记录“纯手搓！挑战真人还原知更鸟名场面”；历史身份沿用 07-28 的 id 与 canonical，本次为第 7 次可见上榜。",
+      "platform": [
+        "bilibili",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "避免将危险操作（电路、燃气等）包装成可随意模仿的手搓教程。"
+      },
+      "score": 88,
+      "score_breakdown": {
+        "heat": 28,
+        "freshness": 30,
+        "reusability": 20,
+        "evidence": 10
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "other",
+          "url": "https://max3d.cc/",
+          "title": "父子手搓机甲机器人太酷了",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T12:07:02+08:00",
+          "note": "第 155、评分 89，晚于 12-02 入选时钟。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+          "title": "B站 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "“纯手搓！挑战真人还原知更鸟名场面”提供跨平台新填料。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV14E19zfEhq/",
+          "title": "纯手搓！挑战真人还原知更鸟名场面",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "从手工制作扩展到真人还原、内容创作。"
+        }
+      ],
+      "summary": "强调从零到一主要由人完成：手搓机甲、手搓 PPT、真人还原名场面，可跨手工、还原、内容创作。",
+      "title": "🛠️ 手搓 XX",
+      "type": "生活方式梗",
+      "usage": "可写“手搓一台咖啡机”“手搓年终总结 PPT”，把从零完成的手工、技术或内容创作都装进这个壳。",
+      "why_spread": "已验证：Max3D 与 B站归档共同提供晚于上次入选时钟的新活动；推测：AI 生成内容越多，亲手做的稀缺感越强。"
+    },
+    {
+      "aliases": [
+        "我又懵懵懂懂过了一年",
+        "懵懵懂懂过了一年"
+      ],
+      "brand_usage": "适合年末盘点、情绪向内容，用“懵懵懂懂过了一年”做年度复盘互动，不贩卖焦虑。",
+      "canonical_phrase": "我又懵懵懂懂过了一年",
+      "days_on_list": 1,
+      "fun_point": "把一年的兵荒马乱轻描淡写成“懵懵懂懂”，自嘲里带着和解，谁听了都想对号入座。",
+      "id": "2026-12-04-woyou-mengmengdongdong-guoyinian",
+      "lifecycle": "rising",
+      "origin": "已验证：Max3D 12-03 12:07 记录“我又懵懵懂懂过了一年”第 67、评分 105；抖音 12-03 固定归档收录同题；源自旧歌《空空如也》，不虚构新起源；本站首次可见。",
+      "platform": [
+        "douyin",
+        "other"
+      ],
+      "published": true,
+      "risk": {
+        "level": "low",
+        "note": "年末自嘲保持温和语境，避免渲染消极情绪。"
+      },
+      "score": 88,
+      "score_breakdown": {
+        "heat": 31,
+        "freshness": 30,
+        "reusability": 18,
+        "evidence": 9
+      },
+      "sources": [
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "other",
+          "url": "https://max3d.cc/",
+          "title": "我又懵懵懂懂过了一年",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T12:07:02+08:00",
+          "note": "同题第 67、评分 105，承担当前热度。"
+        },
+        {
+          "tier": "aggregator",
+          "evidence_role": "popularity",
+          "platform": "douyin",
+          "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/douyin/2026-12-03.md",
+          "title": "抖音 2026-12-03 固定归档",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2026-12-03T00:52:02+08:00",
+          "note": "抖音同题归档，补充当前用法。"
+        },
+        {
+          "tier": "platform_public",
+          "evidence_role": "usage_context",
+          "platform": "douyin",
+          "url": "https://www.douyin.com/hot/2776160",
+          "title": "我又懵懵懂懂过了一年",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "note": "年末自嘲 Caption 入口。"
+        },
+        {
+          "tier": "search_media",
+          "evidence_role": "origin",
+          "platform": "other",
+          "url": "https://www.gmz88.com/gonglue/192044.html",
+          "title": "我懵懵懂懂过了一年歌名、歌手、歌词介绍",
+          "captured_at": "2026-12-04T07:45:09+08:00",
+          "observed_at": "2019-08-28T09:52:39+08:00",
+          "note": "证明源自《空空如也》旧歌词；只作 origin，不承担今日活动。"
+        }
+      ],
+      "summary": "旧歌词转为年末自嘲与年度复盘：我又懵懵懂懂过了一年，什么都没干，但又确实过来了。",
+      "title": "🗓️ 我又懵懵懂懂过了一年",
+      "type": "情绪梗",
+      "usage": "可写“我又懵懵懂懂过了一年，明年继续”，年末复盘、年终总结的自嘲开场白。",
+      "why_spread": "已验证：Max3D 与抖音归档提供当前热度；推测：年末复盘情绪集中，旧歌词翻新正好接住年终感慨。"
+    }
+  ],
+  "policy_version": "v4-editorial-completeness",
+  "rubric_version": "v4-editorial-completeness",
+  "run_report": {
+    "candidates_scanned": 51,
+    "dropped_capacity": 10,
+    "dropped_low_confidence": 15,
+    "dropped_safety": {
+      "政治时政": 1,
+      "灾害事故/刑事案件": 1,
+      "讣闻/疾病伤亡": 1,
+      "明星争议": 1,
+      "隐私/未成年人": 1,
+      "具体品牌/公司/产品": 2,
+      "纯体育赛事结果": 1
+    },
+    "evidence_summary": {
+      "candidates_with_urls": 35,
+      "platform_public_sources": 20,
+      "aggregator_sources": 35,
+      "search_media_sources": 1,
+      "spillover_sources": 0,
+      "dropped_insufficient_evidence": 8
+    },
+    "published": 10,
+    "selection": {
+      "candidate_audit": [
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-dangni-shi-x-dan-ni-y",
+          "canonical_phrase": "当你是X但你Y",
+          "item_id": "2026-12-04-dangni-shi-x-dan-ni-y",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 93,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 30,
+            "reusability": 19,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-suxiang-bushi-yiren-yiju",
+          "canonical_phrase": "素不相识的X一人一句",
+          "item_id": "2026-12-04-suxiang-bushi-yiren-yiju",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 93,
+          "score_breakdown": {
+            "heat": 36,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://weibo.zhaoyizhe.com/date/20261204/",
+            "observed_at": "2026-12-04T07:04:00+08:00"
+          },
+          "candidate_key": "2026-12-04-wo-jiu-zheyang-baoli-zhangkai",
+          "canonical_phrase": "我就这样暴力长开",
+          "item_id": "2026-12-04-wo-jiu-zheyang-baoli-zhangkai",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 92,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-08-16-x-juxianghua",
+          "canonical_phrase": "X具象化",
+          "item_id": "2026-08-16-x-juxianghua",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 91,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-x-shi-nide-huangyan",
+          "canonical_phrase": "X是你的谎言",
+          "item_id": "2026-12-04-x-shi-nide-huangyan",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 91,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 30,
+            "reusability": 19,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-11-02-na-dao-da-jieguo",
+          "canonical_phrase": "拿到大结果",
+          "item_id": "2026-11-02-na-dao-da-jieguo",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 90,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 30,
+            "reusability": 19,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-nidaye-haishi-nidaye",
+          "canonical_phrase": "你大爷还是你大爷",
+          "item_id": "2026-12-04-nidaye-haishi-nidaye",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 90,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 30,
+            "reusability": 20,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-09-07-yong-ai-pindou-dakai-lvxing",
+          "canonical_phrase": "用AI拼豆的方式打开旅行",
+          "item_id": "2026-09-07-yong-ai-pindou-dakai-lvxing",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 89,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 30,
+            "reusability": 20,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-07-28-shoucao-xx",
+          "canonical_phrase": "手搓XX",
+          "item_id": "2026-07-28-shoucao-xx",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 88,
+          "score_breakdown": {
+            "heat": 28,
+            "freshness": 30,
+            "reusability": 20,
+            "evidence": 10
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-woyou-mengmengdongdong-guoyinian",
+          "canonical_phrase": "我又懵懵懂懂过了一年",
+          "item_id": "2026-12-04-woyou-mengmengdongdong-guoyinian",
+          "outcome": "selected",
+          "research_pass": 1,
+          "score": 88,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-weizhekou-x-dacall",
+          "canonical_phrase": "为这口X打call",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 85,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 30,
+            "reusability": 16,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-zai-x-meifenmeimiao",
+          "canonical_phrase": "在X的每分每秒都超Y",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 85,
+          "score_breakdown": {
+            "heat": 29,
+            "freshness": 30,
+            "reusability": 17,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/douyin/2026-12-03.md",
+            "observed_at": "2026-12-03T00:52:02+08:00"
+          },
+          "candidate_key": "2026-07-22-belike-chabie",
+          "canonical_phrase": "Xbelike",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 82,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/douyin/2026-12-03.md",
+            "observed_at": "2026-12-03T00:52:02+08:00"
+          },
+          "candidate_key": "2026-12-04-qingxuanze-nide-x",
+          "canonical_phrase": "请选择你的X",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 83,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 30,
+            "reusability": 19,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-11-19-zui-x-de-yiji",
+          "canonical_phrase": "最X的一集",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 82,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 30,
+            "reusability": 19,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+            "observed_at": "2026-12-03T00:52:02+08:00"
+          },
+          "candidate_key": "2026-12-04-wo-zhenzhishi-zai-x",
+          "canonical_phrase": "我真的只是在X而已",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 81,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-x-henjianduan-duiba",
+          "canonical_phrase": "X很简单的对吧",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 81,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 30,
+            "reusability": 17,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-xinshen-yizhi",
+          "canonical_phrase": "新神已至",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 80,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-ba-x-chuanhuo",
+          "canonical_phrase": "把X穿活了",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 80,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 30,
+            "reusability": 16,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-pinglunqu-luancheng-yiguozhou",
+          "canonical_phrase": "评论区已经乱成一锅粥",
+          "outcome": "dropped_capacity",
+          "research_pass": 1,
+          "score": 79,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 30,
+            "reusability": 18,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-x-xu-houlianpi",
+          "canonical_phrase": "X需厚脸皮",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 86,
+          "score_breakdown": {
+            "heat": 35,
+            "freshness": 30,
+            "reusability": 14,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-wan-x-xiang-zuanjin-y",
+          "canonical_phrase": "玩X像钻进Y",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 85,
+          "score_breakdown": {
+            "heat": 34,
+            "freshness": 30,
+            "reusability": 14,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-qing-buyao-fenpei-x",
+          "canonical_phrase": "请不要为我分配X",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 84,
+          "score_breakdown": {
+            "heat": 32,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://max3d.cc/",
+            "observed_at": "2026-12-03T12:07:02+08:00"
+          },
+          "candidate_key": "2026-12-04-qiudong-gaojigan-chuanpian",
+          "canonical_phrase": "秋冬高级感出片穿搭",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 83,
+          "score_breakdown": {
+            "heat": 35,
+            "freshness": 30,
+            "reusability": 10,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-dafeiyu",
+          "canonical_phrase": "大肥鱼",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 82,
+          "score_breakdown": {
+            "heat": 31,
+            "freshness": 30,
+            "reusability": 12,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-mangxuan-x-kaichu-yincang",
+          "canonical_phrase": "盲选X开出隐藏款",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 79,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-zhekou-x-anli-gei-quanshijie",
+          "canonical_phrase": "这口X想安利给全世界",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 79,
+          "score_breakdown": {
+            "heat": 27,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://weibo.zhaoyizhe.com/date/20261204/",
+            "observed_at": "2026-12-04T07:04:00+08:00"
+          },
+          "candidate_key": "2026-12-04-houhui-youqi",
+          "canonical_phrase": "后会友期",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 79,
+          "score_breakdown": {
+            "heat": 30,
+            "freshness": 30,
+            "reusability": 12,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-tangruo-wo-bu-x",
+          "canonical_phrase": "倘若我不X呢",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 78,
+          "score_breakdown": {
+            "heat": 25,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 8
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/douyin/2026-12-03.md",
+            "observed_at": "2026-12-03T00:52:02+08:00"
+          },
+          "candidate_key": "2026-12-04-yong-x-kaiqi-y-moshi",
+          "canonical_phrase": "用X开启Y模式",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 78,
+          "score_breakdown": {
+            "heat": 26,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/douyin/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:44+08:00"
+          },
+          "candidate_key": "2026-12-04-zhongcan-shenyi",
+          "canonical_phrase": "中餐申遗成功",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 78,
+          "score_breakdown": {
+            "heat": 33,
+            "freshness": 30,
+            "reusability": 6,
+            "evidence": 9
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-wode-x-keyi-shenyi",
+          "canonical_phrase": "我的X可以申遗吗",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 75,
+          "score_breakdown": {
+            "heat": 23,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/3623efceaa2e1511d90cab2efa27cdae3c2630ac/archives/bilibili/2026-12-04.md",
+            "observed_at": "2026-12-04T02:51:42+08:00"
+          },
+          "candidate_key": "2026-12-04-x-xiajiang-yiwanbei",
+          "canonical_phrase": "X下降一万倍而Y不变",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 74,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "popularity",
+            "url": "https://weibo.zhaoyizhe.com/date/20261204/",
+            "observed_at": "2026-12-04T04:13:00+08:00"
+          },
+          "candidate_key": "2026-12-04-nanfang-x-suiji-bofang",
+          "canonical_phrase": "南方X随机播放",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 74,
+          "score_breakdown": {
+            "heat": 22,
+            "freshness": 30,
+            "reusability": 15,
+            "evidence": 7
+          }
+        },
+        {
+          "activity": {
+            "evidence_role": "usage_context",
+            "url": "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/f9c617b6b1d174ae13a91d2d2bac2e3430ff954c/archives/bilibili/2026-12-03.md",
+            "observed_at": "2026-12-03T00:52:02+08:00"
+          },
+          "candidate_key": "2026-12-04-dingfeng-zuoan",
+          "canonical_phrase": "顶蜂作案",
+          "outcome": "dropped_low_confidence",
+          "research_pass": 1,
+          "score": 71,
+          "score_breakdown": {
+            "heat": 20,
+            "freshness": 30,
+            "reusability": 14,
+            "evidence": 7
+          }
+        },
+        {
+          "candidate_key": "2026-10-02-quanwang-jinru-bushaoxin-shidai",
+          "canonical_phrase": "全网进入不烧心时代",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-02-x-jianzhi-zai-xiewo",
+          "canonical_phrase": "X简直在写我",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-08-03-cong-hang-dao-la",
+          "canonical_phrase": "从夯到拉",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-02-wo-zuo-biaoqing-ni-peiyin",
+          "canonical_phrase": "我做X你Y",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-02-zai-lipu-de-ban-dou-youren-shang",
+          "canonical_phrase": "再离谱的X都有人Y",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-01-deng-shieryue-qiji",
+          "canonical_phrase": "等一场十二月的奇迹",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-01-shengda-tuichang",
+          "canonical_phrase": "X盛大退场",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "2026-12-02-ba-x-han-zai-shenshang",
+          "canonical_phrase": "把X焊在Y上",
+          "outcome": "dropped_insufficient_evidence",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-1",
+          "outcome": "dropped_safety",
+          "drop_reason": "政治时政",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-2",
+          "outcome": "dropped_safety",
+          "drop_reason": "灾害事故/刑事案件",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-3",
+          "outcome": "dropped_safety",
+          "drop_reason": "讣闻/疾病伤亡",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-4",
+          "outcome": "dropped_safety",
+          "drop_reason": "明星争议",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-5",
+          "outcome": "dropped_safety",
+          "drop_reason": "隐私/未成年人",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-6",
+          "outcome": "dropped_safety",
+          "drop_reason": "具体品牌/公司/产品",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-7",
+          "outcome": "dropped_safety",
+          "drop_reason": "具体品牌/公司/产品",
+          "research_pass": 1
+        },
+        {
+          "candidate_key": "candidate-8",
+          "outcome": "dropped_safety",
+          "drop_reason": "纯体育赛事结果",
+          "research_pass": 1
+        }
+      ],
+      "editorial_complete": true,
+      "qualified": {
+        "strict_24h": 17,
+        "relaxed_48h": 20,
+        "relaxed_72h": 20
+      },
+      "research_passes": [
+        {
+          "pass": 1,
+          "candidates_added": 51,
+          "cumulative_unique_candidates": 51,
+          "sources_checked": [
+            "weibo",
+            "douyin",
+            "bilibili",
+            "other"
+          ]
+        }
+      ],
+      "tier": "strict_24h"
+    },
+    "sources": [
+      "weibo",
+      "douyin",
+      "bilibili",
+      "other"
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "published"
+}
